@@ -40,6 +40,7 @@ If you make some screenshot cleanup, preserve the file time.txt who creates anim
 9. Open photoshop and load every screenshot we need.
 10. Go to image -> image resolution and select -> nearest neighbour(preserve hard edges) (por aproximación(bordes definidos)).
 11. Select magic wand and cleanup to aislate the sprite, repeat for every frame. IMPORTANT NOTE: turn off soft selection (suavizar) of magic wand or selection tool you are using (magic wand works like a charm).
+
 Other method is selection -> color range, select the green background and ok. (works faster with "transparency" sprites or sprites wich contains "holes".
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/06.PNG)
