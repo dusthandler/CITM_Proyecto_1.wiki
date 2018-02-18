@@ -16,7 +16,7 @@ In this page we try to explain the entire process for extract sprites and tiles 
 
 ### Process:
 
-1. Winkawaks, go to video -> Set background color -> green && correct window ratio -> none.
+1. Winkawaks, go to video -> Set background color -> green && correct window ratio -> none && select video blitter -> normal && game -> neogeo settings -> console (to hide the insert coins sprites, etc).
 2. Search sprite to rip and !save state just before his first aparittion!. 
 3. Pause game and open tools -> shot factory.
 
@@ -28,7 +28,7 @@ In this page we try to explain the entire process for extract sprites and tiles 
 
 5. Step frame and iterate throught scene/animation to rip. Repeat a couple of times before just i think i got it, some times the animation start on other memory direction and swaps to the next and is very easy you lose the first frames.
 6. Load state and pause (intro).
-7. Open animget and Observe -> start.
+7. Open animget and Observe -> start. And return to emulator and press intro (to resume game previously saved).
 8. When the animation/sprite that we needed finish, return to animget and screenshots->save.
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/04.PNG)
@@ -40,12 +40,15 @@ If you make some screenshot cleanup, preserve the file time.txt who creates anim
 9. Open photoshop and load every screenshot we need.
 10. Go to image -> image resolution and select -> nearest neighbour(preserve hard edges) (por aproximación(bordes definidos)).
 11. Select magic wand and cleanup to aislate the sprite, repeat for every frame. IMPORTANT NOTE: turn off soft selection (suavizar) of magic wand or selection tool you are using (magic wand works like a charm).
+Other method is selection -> color range, select the green background and ok. (works faster with "transparency" sprites or sprites wich contains "holes".
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/06.PNG)
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/07.png)
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/08.PNG)
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/09.PNG)
 
 12. Go to file -> export -> layers to file, select png24 transparency and crop layers, press execute and you're done!
+On especific photoshop versions, this option is on File -> "Secuencias de comandos -> capas a archivos..."
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/11.PNG)
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/11_2.PNG)
