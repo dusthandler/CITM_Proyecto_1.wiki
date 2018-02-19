@@ -22,7 +22,7 @@ In this page we try to explain the entire process for extract sprites and tiles 
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/01.PNG)
 
-4. Select blink selected and navigate into the list deselecting wich i dont needed.
+4. Select blink selected and navigate into the list deselecting wich i dont needed. If you want **to extract backgrounds** or another sprite covered by the 8bit layer(UI, etc) deactivate the 8x8 buttonbox on layers section.
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/03.PNG)
 
