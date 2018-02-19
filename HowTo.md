@@ -4,7 +4,7 @@ In this page we try to explain the entire process for extract sprites and tiles 
 
 ### Tools we need:
 
-1. [Winkawaks](http://cps2shock.emu-france.info/download/winkawaks165.zip) , cps1,cps2 and neogeo emulator. [Official Website](http://cps2shock.emu-france.info/).
+1. [Winkawaks](http://cps2shock.emu-france.info/download/winkawaks165.zip) , cps1,cps2 and neogeo emulator. [_Official Website_](http://cps2shock.emu-france.info/). [**Cheats**](https://nofile.io/f/mxdg3kKxATR/lresort.dat) for Last Resort (copy on the cheats folder inside the emulator root path, and after in-game go to Game->Cheats, or ALT+C).
 2. [AnimGet](http://spritedatabase.net/download), to improve screen capture.
 3. Photoshop, what i need to say.
 4. [TexturePacker](https://www.codeandweb.com/texturepacker) (free version) we use this, we like basic algorithm for sprites distribution order, or [SpriteSheet packer](https://github.com/nickgravelyn/SpriteSheetPacker) (open-source), for create automatic spriteSheets.
@@ -33,7 +33,7 @@ In this page we try to explain the entire process for extract sprites and tiles 
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/04.PNG)
 
-If you make some screenshot cleanup, preserve the file time.txt who creates animget (is possible we need the frame time relation when we need to code, and with this file it is possible to speed up the process ).
+If you make some screenshot cleanup, preserve the file time.txt who creates animget (is possible we need the frame time relation when we need to code, and with this file it is possible to speed up the process).
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/05.PNG)
 
@@ -62,13 +62,13 @@ On especific photoshop versions, this option is on File -> "Secuencias de comand
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/13.PNG)
 
-15. You're done!
+15. Press publish Sprite Sheet and ¡you're done!
 
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/howTo/screenshots/letter_A.png" width="512">
 </p>
 
-16. Iterate between steps 0 and 14, and may the force be with you, good luck!
+16. Iterate between steps 2 and 14, and may the force be with you, good luck!
 
 <!--To center an image-->
 <p align="center">
