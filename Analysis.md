@@ -7,8 +7,6 @@
 
 [Welcome page](Home)
 
-[General analysis](Analysis)
-
 [Design](Design)
 
 [User interface](UI)
