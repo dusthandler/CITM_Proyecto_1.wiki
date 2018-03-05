@@ -16,6 +16,10 @@ Last Resort is an arcade shoot 'em up video game by SNK released in 1992. It was
 ## Team photo
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Team_Photo.jpg?raw=true)
 
-## - And the index of sections (right bar does not count).
-
+## Index
+[General analysis](1 General analysis)
+[Design](2 Design)
+[User interface](3 UI)
+[Audio](4 Audio)
+[Art](5 Art)
 [How to extract sprites](HowTo)
