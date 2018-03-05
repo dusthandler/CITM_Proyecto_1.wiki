@@ -1,6 +1,6 @@
 Welcome to the CITM_Proyecto_1 wiki!
 
-##LAST RESORT
+## LAST RESORT
 (Description and screenshot)
 Last Resort is an arcade shoot 'em up video game by SNK released in 1992. It was also released for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii. Its gameplay was heavily inspired by R-Type and its system of pod attached to the player's ship.
 
@@ -16,6 +16,6 @@ Last Resort is an arcade shoot 'em up video game by SNK released in 1992. It was
 ## Team photo
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Team_Photo.jpg?raw=true)
 
-##- And the index of sections (right bar does not count).
+## - And the index of sections (right bar does not count).
 
 [How to extract sprites](HowTo)
