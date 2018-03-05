@@ -1,10 +1,13 @@
 ## General Analysis
-* Genre
-* similar games
-* market positioning
-## Technical profile: 
-hardware used (spu, memory), original resolution, fps, etc.
-## History of the game: 
+### Genre
+Last Resort is a Science Fiction Shot 'Em Up and Bullet Hell sidescroller Arcade Game. The game is developed on a futuristic enviorement where humans have Flying Was Machines. As a Shot 'Em Up game, you have to fight lots of enemys, most of them dying in one or two hits, and as a Bullet Hell, you'll have to have a lot of reflexes and be dodging all the time if you want to survive.
+
+
+* Similar games: Last resort was inspired on some games like and @,@ but its greater inspiration was R-Type.
+* Market Positioning: Last Resort hadn't have a very special position in the market, but the thing that make him different of the rest was his ball, named Unit.
+## Technical profile
+hardware used (cpu, memory), original resolution, fps, etc.
+## History of the game 
 Original creators, date of release, hardware, history of versions, etc.
 
 
