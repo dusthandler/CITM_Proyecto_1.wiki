@@ -5,6 +5,8 @@
 
 ## Index
 
+[Welcome page](Home)
+
 [General analysis](Analysis)
 
 [Design](Design)
