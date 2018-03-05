@@ -1,7 +1,12 @@
 - Workflow of menus: attract player, high scores, end game, etc.
-All the menus have a technological/futuristic aspect. They try to transmit a robotic invasion context and he does it using blue and silver tones. 
+The score, lives, player and POW menus have a technological/futuristic aspect. They try to transmit a robotic invasion context and he does it using blue and silver tones, representative cold colors of intelligence and technology.
+
+![alt text](https://raw.githubusercontent.com/dusthandler/CITM_Proyecto_1/master/docs/Screenshots%20gameplay/UI/Scrore_Lives_PowerBar.PNG)
+
 The "continue Screen"
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Screenshots%20gameplay/UI/Continue.PNG)width="320"
+
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Screenshots%20gameplay/UI/Continue.PNG)
+
 - HUD Analysis: each area of the ingame UI explained.
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc
 
