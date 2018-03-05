@@ -8,3 +8,18 @@ subcategories - player character, 'non-player characters' (e.g. 'monsters'), roo
 objects etc.
 - Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
+
+
+## Index
+
+[Welcome page](Home)
+
+[General analysis](Analysis)
+
+[User interface](UI)
+
+[Audio](Audio)
+
+[Art](Art)
+
+[How to extract sprites](HowTo)
