@@ -7,7 +7,7 @@ Last Resort was mainly inspired on one of the previous big exists of the industr
 R-Type was a Arcade Game released by **Irem** 5 years before Last Resort and had very similar mechanics and Genre.
 
 ### Market Positioning
-Last Resort hadn't a very special position in the market, but the thing that make him different of the rest was his ball, named Unit, however, another games like its spiritual predecessor, R-Type.
+Last Resort hadn't a very special position in the market, but the thing that make him different of the rest was his ball, named Unit, however, another games like its spiritual predecessor, R-Type, also had this ball mechanic.
 
 ## Technical profile
 hardware used (cpu, memory)
