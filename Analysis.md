@@ -4,7 +4,8 @@ Last Resort is a Science Fiction Shot 'Em Up and Bullet Hell Side-Scroller Arcad
 
 ## Similar games
 Last Resort was mainly inspired on one of the previous big exists of the industry, R-Type.
-R-Type was a Arcade Game released by **Irem** 5 years before Last Resort and had very similar mechanics and Genre. ![](https://images-na.ssl-images-amazon.com/images/I/71l8Z1hOZKL.png)
+R-Type was a Arcade Game released by **Irem** 5 years before Last Resort and had very similar mechanics and Genre. 
+![](https://images-na.ssl-images-amazon.com/images/I/71l8Z1hOZKL.png)_R-Type Image._
 
 ## Market Positioning
 Last Resort hadn't a very special position in the market, but the thing that make him different of the rest was his ball, named Unit, however, another games like its spiritual predecessor, R-Type, also had this ball mechanic.
