@@ -13,6 +13,20 @@ Last Resort hadn't a very special position in the market, but the thing that mak
 hardware used (cpu, memory)
 original resolution
 fps
+### CPU
+* Main Processor: Motorola 68000 (12 MHz)
+* Secondary Processor: Zilog Z80 (4 MHz)
+
+### Memory
+RAM:
+* Working RAM: 64 KB
+* Video RAM: 68 KB
+* Z80 RAM: 2 KB
+* Memory Card: 8kb
+
+### Video Settings
+
+
 ## History of the game 
 Original creators, date of release, hardware, history of versions, etc.
 
