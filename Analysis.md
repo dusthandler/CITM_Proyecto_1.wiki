@@ -1,4 +1,4 @@
-## General Analysis
+# General Analysis
 ### Genre
 Last Resort is a Science Fiction Shot 'Em Up and Bullet Hell Side-Scroller Arcade Game. The game is developed on a futuristic enviorement where humans have Flying War Machines. As a Shot 'Em Up game, you'll have to fight lots of enemys, most of them dying in one or two hits, and as a Bullet Hell, you'll have to have a lot of reflexes and be dodging all the time if you want to survive.
 
