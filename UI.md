@@ -8,6 +8,10 @@ The "continue Screen" use red burning letters on a black background to provoke a
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Screenshots%20gameplay/UI/Continue.PNG)
 
+Highscore screen
+
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Screenshots%20gameplay/UI/highscore.png)
+
 - HUD Analysis: each area of the ingame UI explained.
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc
 
