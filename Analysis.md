@@ -11,9 +11,6 @@ R-Type was a Arcade Game released by **Irem** 5 years before Last Resort and had
 Last Resort hadn't a very special position in the market, but the thing that make him different of the rest was his ball, named Unit, however, another games like its spiritual predecessor, R-Type, also had this ball mechanic.
 
 # Technical profile
-hardware used (cpu, memory)
-original resolution
-fps
 ## CPU
 * Main Processor: Motorola 68000 (12 MHz)
 * Secondary Processor: Zilog Z80 (4 MHz)
@@ -26,7 +23,9 @@ fps
 * Memory Card: 8kb
 
 ## Video Settings
-
+* Original Resolution: 320x224 on NTSC and 320x256 on PAL, so it was moved on 4:3.
+* 65.536 colors.
+* 3 scrolls moving at the same time.
 
 # History of the game 
 Original creators, date of release, hardware, history of versions, etc.
