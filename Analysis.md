@@ -28,9 +28,11 @@ Last Resort hadn't a very special position in the market, but the thing that mak
 * 3 scrolls moving at the same time.
 
 # History of the game 
-Originally, it was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh and Eri Kohjitani; Toshio Shimizm and tate Norio at Sound Team, Takefumi Yamamoto on the programming sector and Yasumi Tozo as producer.
+Last Resort was released by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
+It was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh and Eri Kohjitani; Toshio Shimizm and tate Norio at Sound Team, Takefumi Yamamoto on the programming sector and Yasumi Tozo as producer.
 Its first release was in March 23rd of 1992 in USA, and in April 24th of the same year in Japan on Neo Geo System.
-Afterwards, it was ported to PS2, PSP and Wii on 2008 and 2009.
+Afterwards, it was ported to PS2, PSP and Wii on 2008 and 2009. And the last year, in 2017, it was released worldwide for PS4, Xbox One and Nintendo Switch.
+
 
 # Sources
 [Last Resort Wikipedia](https://en.wikipedia.org/wiki/Last_Resort_(video_game))
