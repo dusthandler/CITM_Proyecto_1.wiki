@@ -36,6 +36,7 @@ Afterwards, it was ported to PS2, PSP and Wii on 2008 and 2009. And the last yea
 
 # Sources
 [Last Resort Wikipedia](https://en.wikipedia.org/wiki/Last_Resort_(video_game))
+
 [Last Resort Arcade History](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)
 
 # Index
