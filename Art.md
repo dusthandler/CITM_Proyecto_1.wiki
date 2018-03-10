@@ -8,6 +8,10 @@ should include all animations and be ordered correctly (no memory dumps).
 # Level art
 Analysis of each level art and it’s tileset ready to be used as a png.
 
+-------------------------------------------------------------
+CONCEPT ART HERE
+-------------------------------------------------------------
+
 
 ## Index
 
