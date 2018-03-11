@@ -13,6 +13,8 @@
    * [Stage 5](#stage-5)
 * [Sources](#sources)
 
+***
+
 ### Music
 
 Composers: Toshio Shimizu, Yasuo Yamate
@@ -36,6 +38,8 @@ Composers: Toshio Shimizu, Yasuo Yamate
 |Continue|[Continue](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/Continue.ogg)|![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Continue/Continue2.png)|
 |Ending|[The Sunset Sky Part II](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/08-THE-SUNSET-SKY-PART-II-LAST-STAGE-CLEAR-_-ENDING-.ogg)|![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd.png)|
 |High Score|[ Flower Dancing ](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/HighScore.ogg)|![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Highscores/Highscore.png)|
+
+***
 
 #  SFX 
 
