@@ -31,8 +31,7 @@
 
 ***
 
-
-Last Resort is an arcade shoot 'em up video game by SNK released in 1992. It was also released for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii, and in 2017, for PS4, Xbox One and Nintendo Switch. Its gameplay was heavily inspired by R-Type and its system of pod attached to the player's ship.
+Last Resort is one of the greatest arcade shoot 'em up videogames because of his great technical quality for the times of his release and it's very well-known for his challenging and brutally difficulty. The original version of the game was released in 1992 for NeoGeo Arcade Systems by SNK. Later was released for NeoGeo CD. Since then, was remastered in SNK Arcade Classics Vol.1 for the PS2, PSP and Wii in 2007 and later on, in 2017, for PS4, Xbox One and Nintendo Switch. This game is an spiritual sequel of R-Type, because of the similarity of their mechanics. Also, his art was very inspired on the manga Akira.
 
 <p align="center">
 <img src="http://www.mobygames.com/images/shots/l/101879-last-resort-neo-geo-screenshot-boss.gif" width="480">
