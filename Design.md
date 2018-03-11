@@ -26,7 +26,7 @@ sprite_4|Lamella|1|hits|points|Appears in the middle of the screen to impact the
 sprite_tank|Unknown|1|hits|points|The second boss of the first level. This tank two turrets, one bigger than the other, that shoot the player. It moves along the road in order to follow the player. 
 sprite_5|Metal Bee|1|hits|points|This bee tracks your position in order to hunt the players.
 sprite_6|Unknown|1|hits|points|Appears during the fight with the level one final boss. Chases the players in order to take you down. 
-sprite_7|Unknown|1|hits|points|Level one final boss. It’s a metal half-skeleton robot that throws common projectiles, a laser beam from the crotch and also will try to tackle the players.
+sprite_7|Brucken|1|hits|points|Level one final boss. It’s a metal half-skeleton robot that throws common projectiles, a laser beam from the crotch and also will try to tackle the players.
 sprite|Unknown|2|hits|points|These ships come from the background and they will charge and try to crash into the player.
 sprite|Unknown|2|hits|points|It does a zig-zag trajectory simulating an obstacle. 
 s|Unknown|2|h|p|Spawns from the early ruins of level 2. They will try to collide into the players.
@@ -42,10 +42,14 @@ s|Unknwon|3|h|p|This enemy spawn from the level two submarine, jumping into the 
 s|Unknwon|3|h|p|This enemy jump seeking the player and explodes. 
 s|Unknwon|3|h|p|This boss from the level three has only one weakness and it occurs when he opens its eye and shoots a laser beam burst. 
 s|Unknwon|3|h|p|Level 3 final boss.  In the first stage the player fights against the robot’s leg which has its weakness on its knees which also shoot a laser beam and autotargeted missiles, also has a gun that shoots bomber ships. The second stages consist on the robot’s upper side, it shoots autotargeted missiles from the chest and opens its eye which is its only weakness point. 
-s|Unknwon|4|h|p|
-s|Unknwon|4|h|p|
-s|Unknwon|4|h|p|
-s|Unknwon|4|h|p|
+s|Unknwon|4|h|p|These enmies walk towards the player and jumps into him.
+s|Unknwon|4|h|p|Acts as a blocker to the player and shoots lasers breams when it opens.
+s|Red Bug|4|h|p|Move towards the player, when they are close enough they act as a turret. 
+s|Unknwon|4|h|p|This enemy has laser turrets attached all over its surface.
+s|Unknwon|4|h|p|Obstacle that moves up and down. 
+s|Unknwon|4|h|p|This mine will pursuit the player until its nearby to explode. 
+
+
 
 
 
