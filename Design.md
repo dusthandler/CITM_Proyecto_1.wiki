@@ -36,10 +36,17 @@ s|Unknwon|2|h|p|These enemies are small turrets located in the walls that are ab
 s|Unknwon|2|h|p|This mini tank shoots autotargeted missiles. 
 s|Unknwon|2|h|p|This enemy supports the level two final boss and casts grenades that seek the player.
 s|Unknwon|2|h|p|Level two final boss. It has cannons and a big flamethrower. 
-s|Unknwon|3|h|p|
-s|Unknwon|3|h|p|
-s|Unknwon|3|h|p|
-s|Unknwon|3|h|p|
+s|Unknwon|3|h|p|Follows a sinusoidal trajectory, acts as a collider. 
+s|Unknwon|3|h|p|This submarine shoots autotargeted missiles and its equipped with small turrets. It moves along the water to follow the players ship. 
+s|Unknwon|3|h|p|This enemy spawn from the level two submarine, jumping into the air and shooting the player.
+s|Unknwon|3|h|p|This enemy jump seeking the player and explodes. 
+s|Unknwon|3|h|p|This boss from the level three has only one weakness and it occurs when he opens its eye and shoots a laser beam burst. 
+s|Unknwon|3|h|p|Level 3 final boss.  In the first stage the player fights against the robot’s leg which has its weakness on its knees which also shoot a laser beam and autotargeted missiles, also has a gun that shoots bomber ships. The second stages consist on the robot’s upper side, it shoots autotargeted missiles from the chest and opens its eye which is its only weakness point. 
+s|Unknwon|4|h|p|
+s|Unknwon|4|h|p|
+s|Unknwon|4|h|p|
+s|Unknwon|4|h|p|
+
 
 
  
