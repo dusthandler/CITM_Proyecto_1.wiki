@@ -4,12 +4,12 @@
 
 # Design
 ## Page Content:
-1. [Narrative Structure](#narrative-structure)
-1. [Pick-Up Items](#pick-up-items)
-1. [Enemies](#enemies)
-1. [GamePlay](#gameplay)
-1. [Controls](#controls)
-1. [Sources](#sources)
+* [Narrative Structure](#narrative-structure)
+* [Pick-Up Items](#pick-up-items)
+* [Enemies](#enemies)
+* [GamePlay](#gameplay)
+* [Controls](#controls)
+* [Sources](#sources)
 
 ### Narrative Structure
 
