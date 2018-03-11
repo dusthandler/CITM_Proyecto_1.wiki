@@ -28,7 +28,13 @@ sprite_5|Metal Bee|1|hits|points|This bee tracks your position in order to hunt 
 sprite_6|Unknown|1|hits|points|Appears during the fight with the level one final boss. Chases the players in order to take you down. 
 sprite_7|Unknown|1|hits|points|Level one final boss. It’s a metal half-skeleton robot that throws common projectiles, a laser beam from the crotch and also will try to tackle the players.
 sprite|Unknown|2|hits|points|These ships come from the background and they will charge and try to crash into the player.
- sprite|Unknown|2|hits|points|It does a zig-zag trajectory simulating an obstacle. 
+sprite|Unknown|2|hits|points|It does a zig-zag trajectory simulating an obstacle. 
+s|Unknown|2|h|p|Spawns from the early ruins of level 2. They will try to collide into the players.
+s|Unknwon|2|h|p|
+s|Unknwon|2|h|p|
+s|Unknwon|2|h|p|
+s|Unknwon|2|h|p|
+
 
  
 
