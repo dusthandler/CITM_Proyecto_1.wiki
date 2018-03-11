@@ -67,8 +67,11 @@ You can find a link to the image of the menu clicking on its name.
 - Typographies
 
 - Pow bar
+
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/pow.png)
+
 - Player icon
+
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/player%20icon.png)
 
 ## Index
