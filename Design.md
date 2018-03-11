@@ -28,11 +28,11 @@ However, we find also a alternative narrative, and we think this is cool and try
 ## Pick-up items
 Picture|Name|Description
 -------|----|-----------
-sprite|H-Power|This power-up gives the player missiles.
-sprite|L-Power|This powe-up gives the player lasers.
-sprite|G-Power|This powe-up gives the player bombs.
-sprite|S-Power|This pick-up boosts player's movement.
-sprite|Z-Power|This pick-up slows down the player's movement. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20H/Caja%20Azul.png?raw=true) ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20H/Caja%20Roja.png?raw=true)|H-Power|This power-up gives the player missiles.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20L/Azul.png?raw=true) ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20L/Roja.png?raw=true)|L-Power|This powe-up gives the player lasers.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20G/Caja%20Azul.png?raw=true) ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20G/Caja%20Roja.png?raw=true)|G-Power|This powe-up gives the player bombs.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20S.png?raw=true)|S-Power|This pick-up boosts player's movement.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/General/Power_Ups_Boxes/Caja%20Z.png?raw=true)|Z-Power|This pick-up slows down the player's movement. 
 
 
 
