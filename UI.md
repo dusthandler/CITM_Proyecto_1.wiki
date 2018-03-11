@@ -10,7 +10,7 @@ The score, lives, player and POW menus have a technological/futuristic aspect. T
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/all%20ui.png)
 
-You can find a link to the image of the menu in its name.
+You can find a link to the image of the menu clicking on its name.
 
 1) [Neo-Geo title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)- Screen shows you the game console name.
 
