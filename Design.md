@@ -71,9 +71,9 @@ Picture|Name|Stage|Hits|Points|Description
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/boss_lvl4.png?raw=true)|Unknwon|4|60|5000|Level four final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points.
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/ground_armor.png?raw=true)|Unknwon|5|3|300|These enemies move around, when they are nearby the player they shoot.
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/space_armor.png?raw=true)|Unknwon|5|5|200|When spawns remains inmobile shooting laser beams. 
-![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%205/Asteroids/little_asteroid/Cut/Little_asteroid_0025_lresort004.png?raw=true)|Asteroids|5|h|p|Obstacles.
-![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/space_eye.png?raw=true)|Unknwon|5|h|p|Appears like a wall and shoots, act as a blocker as well. 
-![]()|Unknwon|5|h|p|This enemy is a huge ship equipped with a lot of static turrets along its surface. Also shoots huge laser beams and huge missiles. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%205/Asteroids/little_asteroid/Cut/Little_asteroid_0025_lresort004.png?raw=true)|Asteroids|5|1-3|-|Obstacles.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/space_eye.png?raw=true)|Unknwon|5|7|300|Appears like a wall and shoots, act as a blocker as well. 
+![]()|Unknwon|5|-|-|This enemy is a huge ship equipped with a lot of static turrets along its surface. Also shoots huge laser beams and huge missiles. 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/KING.png?raw=true)|Unknwon|5|-|5000|Level five final boss. This boss is supported by a mass of turrets and shoots a laser beam that spreads into eight lasers. 
 
 ## Gameplay
