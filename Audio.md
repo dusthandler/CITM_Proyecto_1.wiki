@@ -1,24 +1,3 @@
-- Music: List of each music track with a screenshot of the area where it plays (use ogg format).
-- FX: List of effects that the game use and the events that fire them (use wav format).
-- Individual links to all the files in wav and ogg format
-
-# Page content
-
-* [Game music](#game-music)
-* [SFX: List of effects](#sfx---list-of-effects)
- 
-  * [General Sounds Folder](#general-sounds-folder)
-  * [Special Sounds](#special-sounds)
-  * [Spaceship Shoots](#spaceship-shoots)
-  * [Pick-Up Sounds](#pick-up-sounds)
-  * [Explosions](#explosions)
-  * [Stage 1](#stage-1)
-  * [Stage 2](#stage-2)
-  * [Stage 3](#stage-3)
-  * [Stage 4](#stage-4)
-  * [Stage 5](#stage-5)
-
-***
 ### Music
 
 |Level| Music                   |Image of when it starts  | 
@@ -47,61 +26,62 @@
 
 Here are grouped the SFX that are repeated in all or several levels
  
-Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire SFX folder.
-
--  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
-- Continue?
+-  [Coin inserted](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/General/001.%20Coin%20inserted.wav)
 
 ## Spaceship
 
-- [Standart Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
-- [Charging HOU Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
+- [Standart Shoot](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/Shoots/004.%20Shot%20-%20center.wav)
+- [Charging Unit](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
 - [Charged HOU Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/008.%20Charging%20shot.wav):
 - [Charged HOU, Releasing](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/008.%20Charging%20shot.wav)
-- [Laser Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/013.%20Lasser_1-Center.WAV)
-- [Laser Shoot Lvl 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/014.%20Lasser_2-Center.WAV) 
-- [Laser Shoot Lvl 3](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/015.%20Lasser_3-Center.WAV)
-- [Rockets Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/016.%20Rocket%20launcher%20-%20fire%20-%20center.WAV)
-- [Rocket Explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/017.%20Rocket%20launcher%20-%20explotding.wav)
-- [Bomb Drop Sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/010.%20Bomb%20-%20center.WAV)
+- [Laser](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/Shoots/013.%20Lasser_1-Center.WAV)
+- [Laser Lvl 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/Shoots/014.%20Lasser_2-Center.WAV) 
+- [Laser Lvl 3](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/Shoots/015.%20Lasser_3-Center.WAV)
+- [Rockets Shoot](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/Shoots/016.%20Rocket%20launcher%20-%20fire%20-%20center.WAV)
+- [Rocket Explosion](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/Shoots/017.%20Rocket%20launcher%20-%20explotding.wav)
+- [Bomb Drop Sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/PowerUps/010.%20Bomb%20-%20center.WAV)
+- [Player dying](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/005.%20Death.wav)
 
 ## Power up
 
-- [Damage Upgrade](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/018.%20Damage%20upgrade.wav)
-- [Upgrade Velocity Pick-Up](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/019.%20Move%20speed%20upgrade.wav)
-- [Downgrade Velocity Pick-Up](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/024.%20Move%20speed%20downgrade.wav)
+- [Damage Upgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/PowerUps/018.%20Damage%20upgrade.wav)
+- [Speed Upgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/PowerUps/019.%20Move%20speed%20upgrade.wav)
+- [Speed Downgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/Main_Char/PowerUps/024.%20Move%20speed%20downgrade.wav)
 
 ## Explosions
-- [Player explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/005.%20Death.wav)
-- [Standart Explosion 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/006.%20Explosion%201%20-%20center.wav)
-- [Standart Explosion 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/007.%20Explosion%202%20-%20center.WAV)
+
+
+- [Explosion 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/General/006.%20Explosion%201%20-%20center.wav)
+- [Explosion 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/General/007.%20Explosion%202%20-%20center.WAV)
 
 ## Stage 1:
 
--  [Robot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav) (first mini boss)
-- [Lamella Enemy](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/102.%20Flying%20samurais.wav)
-- [Tank Engine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/104.%20Tank%20-%20Engine.wav) (second mini boss)
-- [Tank Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/105.%20Tank%20-%20Shot.wav) (second mini boss)
-- [Final Boss Spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
-- [Final Boss Atack sound 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav) (fireball)
-- [Final Boss Enemy Spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/108.%20Boss1%20-%20Attack%202.wav) (hunters boss):
-- [Final Boss Attack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav) (blue fireballs):
-- [Final Boss Attack 3](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav) (mini laser):
-- [Final Boss attack 4](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav) (explosion):
+-  [Iron Craw](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/101.%20Iron%20craw%20(mini%20boss).wav)
+- [Lamella](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/102.%20Lamella.wav)
+- [Tank Engine](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/104.%20Tank%20-%20Engine.wav)
+- [Tank Shoot](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/105.%20Tank%20-%20Shot.wav)
+- [Final Boss appears](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
+- [Final Boss Atack 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav)
+
+
+- [Final Boss Attack 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/108.%20Boss1%20-%20Attack%202.wav):
+- [Final Boss Attack 3](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/110.%20Boss1%20-%20Attack%203%20(fall).wav):
+- [Final Boss attack 4](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_1/111.%20Boss1%20-%20Attack%203%20(explosion).wav):
+
 ## Stage 2:
 
-- [Enemy Ship Human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
-- [Enemy Ship Human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav) (combustion)
-- [Space Ship Immersion Under Water](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/203.%20Ship%20immersion.wav)          
-- [Ship Getting Out Of The Water](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
-- [Gustav Spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/206.%20Snake%20(spawn).wav)
-- [Gustav Emerging From Watter](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/205.%20Snake%20(emerging).wav)
-- [Gustav Getting Into The Water](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/207.%20Snake%20(getting%20into%20the%20water).wav)
-- [Mini Gunner](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/208.%20Gunner.wav)
-- [Mini tank atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/209.%20Spider%20tank%20-%20Attack%20-%201.wav)
-- [Mini Tank Attack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/210.%20Spider%20tank%20-%20Attack%20-%202.wav)
-- [Final Boss 2 Atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
-- [Final Boss 2 Atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
+- [Kamikaze](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/201.%20Needle_Kamikaze%20(spawn).wav)
+- [Kamikaze combustion](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/202.%20Needle_Kamikaze%20(combustion).wav)
+- [Space Ship Immersion Under Water](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/203.%20Ship%20immersion.wav)          
+- [Ship Getting Out Of The Water](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
+- [Gustav Spawn](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/206.%20Gustav_Snake%20(spawn).wav)
+- [Gustav Emerging From Watter](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/205.%20Gustav_Snake%20(emerging).wav)
+- [Gustav Getting Into The Water](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/207.%20Gustav_Snake%20(getting%20into%20the%20water).wav)
+- [Barrel Gunner](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/208.%20Barrel_Gunner.wav)
+- [Caterpillar Tank atack 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/209.%20Caterpillar_Spider%20tank%20-%20Attack%20-%201.wav)
+- [Caterpillar Tank Attack 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/210.%20Caterpillar_Spider%20tank%20-%20Attack%20-%202.wav)
+- [Final Boss 2 Atack 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
+- [Final Boss 2 Atack 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
 
  ## Stage 3:
 
