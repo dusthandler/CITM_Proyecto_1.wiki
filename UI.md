@@ -53,27 +53,16 @@ You can find a link to the image of the menu clicking on its name.
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/4T/Cut/Spritesheet/Tittle%204T.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/5R/Cut/Spritesheet/Tittle%205R.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/6E/Cut/Spritesheet/Tittle%206E.png" width="320">
-<img src="" width="320">
-<img src="" width="320">
-<img src="" width="320">
-<img src="" width="320">
-<img src="" width="320">
-<img src="" width="320">
-<img src="" width="320">
-<img src="" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/7S/Cut/Spritesheet/7S_Spritesheet.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/8O/Cut/Spritesheet/8O_Spritesheet.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/9R/Cut/Spritesheet/9R_Spritesheet.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/10T/Cut/Spritesheet/10T_Spritesheet.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/LAST%20RESORT%20spritesheet/Last%20Resort%20Spritesheet.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/Push_Start_Button_Spritesheet/Push_Start_Button_Spritesheet/Push_Start_Button_Spritesheet.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/SNK/SNK.png" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/SNK_CORPORATION_1992/SNK_CORPORATION_1992.png" width="320">
 </p> 
 
-
-
-
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/7S/Cut/Spritesheet/7S_Spritesheet.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/8O/Cut/Spritesheet/8O_Spritesheet.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/9R/Cut/Spritesheet/9R_Spritesheet.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/10T/Cut/Spritesheet/10T_Spritesheet.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/LAST%20RESORT%20spritesheet/Last%20Resort%20Spritesheet.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/Push_Start_Button_Spritesheet/Push_Start_Button_Spritesheet/Push_Start_Button_Spritesheet.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/SNK/SNK.png)
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/SNK_CORPORATION_1992/SNK_CORPORATION_1992.png)
 
 - Typographies
 
