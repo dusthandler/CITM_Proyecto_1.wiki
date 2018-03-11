@@ -45,23 +45,25 @@ s|Unknwon|3|h|p|This submarine shoots autotargeted missiles and its equipped wit
 s|Unknwon|3|h|p|This enemy spawn from the level two submarine, jumping into the air and shooting the player.
 s|Unknwon|3|h|p|This enemy jump seeking the player and explodes. 
 s|Unknwon|3|h|p|This boss from the level three has only one weakness and it occurs when he opens its eye and shoots a laser beam burst. 
-s|Unknwon|3|h|p|Level 3 final boss.  In the first stage the player fights against the robot’s leg which has its weakness on its knees which also shoot a laser beam and autotargeted missiles, also has a gun that shoots bomber ships. The second stages consist on the robot’s upper side, it shoots autotargeted missiles from the chest and opens its eye which is its only weakness point. 
+s|Unknwon|3|h|p|Level three final boss.  In the first stage the player fights against the robot’s leg which has its weakness on its knees which also shoot a laser beam and autotargeted missiles, also has a gun that shoots bomber ships. The second stages consist on the robot’s upper side, it shoots autotargeted missiles from the chest and opens its eye which is its only weakness point. 
 s|Unknwon|4|h|p|These enmies walk towards the player and jumps into him.
 s|Unknwon|4|h|p|Acts as a blocker to the player and shoots lasers breams when it opens.
 s|Red Bug|4|h|p|Move towards the player, when they are close enough they act as a turret. 
 s|Unknwon|4|h|p|This enemy has laser turrets attached all over its surface.
 s|Unknwon|4|h|p|Obstacle that moves up and down. 
 s|Unknwon|4|h|p|This mine will pursuit the player until it is nearby to explode. 
-s|Unknwon|4|h|p|Level 4 boss. It moves over the walls and has its weakness located in the center where it shoots laser beams. 
-s|Unknwon|4|h|p|Level 4 final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points.
+s|Unknwon|4|h|p|Level four boss. It moves over the walls and has its weakness located in the center where it shoots laser beams. 
+s|Unknwon|4|h|p|Level four final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points.
 s|Unknwon|5|h|p|These enemies move around, when they are nearby the player they shoot.
 s|Unknwon|5|h|p|When spawns remains inmobile shooting laser beams. 
 s|Unknwon|5|h|p|Act as an obstacle.
 s|Unknwon|5|h|p|Appears like a wall and shoots, act as a blocker as well. 
 s|Unknwon|5|h|p|This enemy is a huge ship equipped with a lot of static turrets along its surface. Also shoots huge laser beams and huge missiles. 
-s|Unknwon|5|h|p|Level 5 final boss. This boss is supported by a mass of turrets and shoots a laser beam that spreads into eight lasers. 
+s|Unknwon|5|h|p|Level five final boss. This boss is supported by a mass of turrets and shoots a laser beam that spreads into eight lasers. 
 
 ## Gameplay
+*Last Resort* has five divided levels. Each level is loaded immediately with action. The player has to break through tons of enemis, including mini-bosses and obstacles, in order to reach the final boss of each level. 
+The *High Orbital Unit* helps the main character fight the enemies along the whole game, this orbital unit has its own behavior or can be static depending the player's decision. The ship can be upgraded taking the pick-up items that some enemies drop, the upgrade will depend on which pick-up the player has taken. 
 
 
 ## Controls 
