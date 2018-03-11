@@ -1,11 +1,13 @@
+[Return to home](Home)
+
 # General Analysis
 ## Page Content:
-1. [Genre](#genre)
-1. [Similar Games](#similar-games)
-1. [Curiosities](#curiosities)
-1. [Technical Profile](#technical-profile)
-1. [History of the game](#history-of-the-game)
-1. [Sources](#sources)
+* [Genre](#genre)
+* [Similar Games](#similar-games)
+* [Curiosities](#curiosities)
+* [Technical Profile](#technical-profile)
+* [History of the game](#history-of-the-game)
+* [Sources](#sources)
 
 ***
 
