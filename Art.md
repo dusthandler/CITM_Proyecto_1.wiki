@@ -67,13 +67,17 @@ And you can see ALL the sprites and spritesheets [here](https://github.com/dusth
 
 * ## Level 1: City Wasteland
 
-(general capture level 1)
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/LEVEL%201%201.jpg" width="320">
 
 The beginning of the game, the middle of the story. 
 The journey starts with you and your ship flying over a highway. Enemies suddenly appear to fight you, shoot them in order to get points and the chance of getting a valuable pick-up which give you weapons boost. You will get a big enemy that appears from the back rather than the sides, this enemy will take you extra time to take down. There are some harmless cars that will provide you extra points If you shot them.
 Once you get the tunnel, you’ll reach the first checkpoint. Inside the tunnel, the enemies will appear very quickly and it will become crowded very quickly. Some enemies will appear within the air and others from the right side. After a few waves of enemies, you’ll reach the level one mid-boss. 
 The mid-boss is a huge tank, it will fire bullets at you and there will be other enemies that will also try to take you down.  After this boss, you will have to battle more enemies until you reach the final level one boss.
 The final boss consists of a half-destroyed metal skeleton. His most powerful weapon is as well his weakness, an eye located in his crotch. There may be another opponent that comes with the skeleton that will support the metal skeleton. 
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/Level%201%202.jpg" width="320">
 
 ### And the tilemaps here:
 * Background tilemap:
@@ -90,14 +94,20 @@ The final boss consists of a half-destroyed metal skeleton. His most powerful we
 
 * And full spritesheets [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%201/Background)
 
+***
+
 * ## Level 2: Flooded Wasteland
 
-(general captures here)
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/LEVEL%202%201.jpg" width="320">
 
 At the beginning of the stage you can appreciate how the previous stage city has been flooded and destroyed. It is raining and new enemies eventually will show up in waves.
 Like the previous level, you will have to fight stronger enemies and in this case are the large flying snakelike robots. These are invulnerable to your shots all over their body but their head when it opens. Before reaching the second part of this level, you will encounter a mass of enemies and more attackers. 
 The second part consists of the city ruins where you’ll find enemies attached to walls besides the common level two enemies and small tank that shoot autotargeted missiles. 
 Finally, the boss is a flooded trash heap that looks like an engine. This boss has a big flamethrower besides his common weapons that shoot green projectiles. Before the fight, two enemies come at a huge speed from the be behind to support the final enemy. These supporters cast grenades that follow your position and they seem to heal the boss. 
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/LEVEL%202%202.jpg" width="320">
 
 ### And the tilemaps here:
 * Background tilemap:
@@ -115,6 +125,8 @@ In this level the midground is composed by par and non pair rain particle effect
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%202/Foreground_2.png)
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%202)
+
+***
 
 * ## Level 3: Cave Lair
 
@@ -153,6 +165,8 @@ this level does not have tilemap here
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%203/Foreground_3.png)
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%203)
+
+***
 
 * ## Level 4: Volcanic Lair
 
@@ -214,6 +228,8 @@ Part2 (boss aproximation):
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%204/Background)
 
+***
+
 * ## Level 5: Outer Space
 
 At the start of the level, you appear in the space and quickly enemies come around. After a couple of seconds a giant spaceship appears from upside the screen and start shooting you bullets. You have to shoot the downside of the spaceship down while more enemies continues appearing. Once you defeat it, the spaceship goes down while shoots big bullets to you with its drive.
@@ -253,9 +269,13 @@ In this level design also has seems to do not include any midground too.
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%205/background)
 
+***
+
 ## Sources
 
 [Manual JAP](https://archive.org/details/neogeomanuals)
+
+***
 
 ## Index
 
