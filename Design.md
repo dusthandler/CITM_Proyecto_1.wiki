@@ -17,7 +17,7 @@ The infected computer ends up attacking the Earth. Humans last hope remains in s
 “It is the not too distant future. Humanity has created a utopian world based on industrialism and expansion... but it would not last. Politics and the need for power have corrupted the world's leaders, and invaders from other worlds have taken the opportunity to destroy the world. The once great human cities have been destroyed and only a few patches of human existence remain. Some freedom fighters still exist, and now they fly their ships into enemy territory to defeat the aliens and save the world.” *(Sub Sane, 2005)*
 
 ## Enemies
-Sprite|Name|Level|Hits|Points|Description
+Sprite|Name|Stage|Hits|Points|Description
 ------|----|-----|----|------|-----------
 car_sprite|Unknown|1|1|100|Harmless enemies. They appear at the beginning of the level one. 
 sprite_2|Unknown|1|1|points|This enemy does nothing but passing through the screen acting as an obstacle. 
