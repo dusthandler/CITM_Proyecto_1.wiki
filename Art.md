@@ -3,16 +3,16 @@
 ***
 
 ## Page Content:
-1. [Mood Analysis](#mood-analysis)
-1. [Concept Art](#concept-art)
-1. [Sprites](#sprites)
-1. [Level Art](#level-art)
+* [Mood Analysis](#mood-analysis)
+* [Concept Art](#concept-art)
+* [Sprites](#sprites)
+* [Level Art](#level-art)
     * [Level 1](#level-1-city-wasteland)
     * [Level 2](#level-2-flooded-wasteland)
     * [Level 3](#level-3-cave-lair)
     * [Level 4](#level-4-volcanic-lair)
     * [Level 5](#level-5-outer-space)
-1. [Sources](#sources)
+* [Sources](#sources)
 
 # Mood Analysis
 
