@@ -24,9 +24,9 @@ You can find a link to the image of the menu in its name.
 
 7) [Stage clear](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Stages/Stage1.png)- When the player complete a level this menu shows the score and the bonus score won.
 
-8) [Hightscores](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Highscores/Highscore.png)-
+8) [Hightscores](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Highscores/Highscore.png)- A list of the highest scores recorded.
 
-9) [Continue](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Continue/Continue0.png)- Use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
+9) [Continue](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Continue/Continue0.png)- shows the player how much time he has to retry before losing the complete progress. Use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
 
 10) [Game over](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20over/GameOver.png)- 
 
