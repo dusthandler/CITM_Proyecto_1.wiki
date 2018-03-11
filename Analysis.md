@@ -198,15 +198,8 @@ However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/last_resort_cartridge_jap.jpg" width="320">
 </p>
 
-## Controls
-The controls were pretty simple, for movement you had the stick, and you had one button for shoot. If you mantained the button pressed, you could charge the ball and launch it for great damage.
 ### NeoGeo Arcade Console
 ![](http://www.giganteguerreiro.com.br/image/cache/catalog/Maquinas%20completas/NeoGeo%20Desmont%C3%A1vel/neogeo%20g%20001-800x800.jpg)
-
-### NeoGeo Home AES console controls
-<p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/neogeoController.jpg" width="320">
-</p>
 
 # History of the game 
 Last Resort was released and published by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
