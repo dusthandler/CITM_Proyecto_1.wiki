@@ -30,11 +30,10 @@ You can find a link to the image of the menu in its name.
 
 10) [Game over](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20over/GameOver.png)- 
 
-11) Game completed (1rst time)-
+11) [Game completed](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd.png) (1rst time)-
 
-12,13,14) Game completed (2nd time)-
+12,13,14) [Game completed (2nd time)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd2.png)-
 
-Highscore screen
 
 - HUD Analysis: each area of the ingame UI explained.
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc
