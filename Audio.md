@@ -1,3 +1,16 @@
+[Return to home](Home)
+
+# General Analysis
+## Page Content:
+* [Music](#music)
+* [SFX](#sfx)
+   * [Stage 1](#stage-1)
+   * [Stage 2](#stage-2)
+   * [Stage 3](#stage-3)
+   * [Stage 4](#stage-4)
+   * [Stage 5](#stage-5)
+* [Sources](#sources)
+
 ### Music
 
 Composers: Toshio Shimizu, Yasuo Yamate
@@ -150,7 +163,7 @@ Here are grouped the SFX that are repeated in all or several levels
 
 ***
 
-##Sources
+## Sources
 
 [Wikipedia](https://en.wikipedia.org/wiki/Last_Resort_(video_game))
 
