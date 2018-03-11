@@ -210,11 +210,12 @@ The controls were pretty simple, for movement you had the stick, and you had one
 
 # History of the game 
 Last Resort was released by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
-It was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh and Eri Kohjitani; Toshio Shimizm and tate Norio at Sound Team, Takefumi Yamamoto on the programming sector and Yasumi Tozo as producer. Snk also published the game
+It was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh and Eri Kohjitani; Toshio Shimizm and tate Norio at Sound Team, Takefumi Yamamoto on the programming sector and Yasumi Tozo as producer. Snk also published the game.
+
 Versions:
 * Its first release was in March 23rd of 1992 in USA, and in April 24th of the same year in Japan on Neo Geo System.
 * Afterwards, it was ported to PS2, PSP and Wii on 2008 and 2009. 
-* And the last year, in 2017, the studio named Hamster Corporation was responsible of the release Last Resort worldwide for PS4, Xbox One and Nintendo Switch.
+* And the last year, in 2017, the studio named Hamster Corporation was in charge of the release Last Resort worldwide for PS4, Xbox One and Nintendo Switch.
 
 The game's plot address about a computer revolution attack in a far future. Humans have developed technology for space colonization but a virus infects all computers, including the Earth's defence, to make a war againts humans.
 
