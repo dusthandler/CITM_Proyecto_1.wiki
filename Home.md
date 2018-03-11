@@ -46,7 +46,7 @@ Last Resort is an arcade shoot 'em up video game by SNK released in 1992. It was
 | ------------- |:-------------:|:-------------:|
 | Kevin      | Management |[DustHandler](https://github.com/dusthandler)|
 | José Antonio      | Code      |[PeterMcP](https://github.com/peterMcP)|
-| Rafa | Art/Design      |[RadaKanex](https://github.com/RafaKanex)|
+| Rafa | Art/Design      |[RafaKanex](https://github.com/RafaKanex)|
 | Víctor | QA      |[VictorSegura99](https://github.com/VictorSegura99)|
 
 ## Team photo
