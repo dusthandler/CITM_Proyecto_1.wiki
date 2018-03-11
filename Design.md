@@ -9,12 +9,6 @@ objects etc.
 - Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
 
-## Storyline
-Many years in the future, the human race has finally figured out how to settle colonies in the space. Nevertheless, a mysterious virus attacks the primary computer operating the first mankind space station, causing all their automated machines and other humans to turn against them. 
-The infected computer ends up attacking the Earth. Humans last hope remains in sending someone in the helm of an advanced fighting ship that is immune to getting this virus. 
-
-## Alternative storyline
-“It is the not too distant future. Humanity has created a utopian world based on industrialism and expansion... but it would not last. Politics and the need for power have corrupted the world's leaders, and invaders from other worlds have taken the opportunity to destroy the world. The once great human cities have been destroyed and only a few patches of human existence remain. Some freedom fighters still exist, and now they fly their ships into enemy territory to defeat the aliens and save the world.” *(Sub Sane, 2005)*
 
 ## Enemies
 Sprite|Name|Stage|Hits|Points|Description
