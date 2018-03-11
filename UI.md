@@ -10,11 +10,11 @@ The score, lives, player and POW menus have a technological/futuristic aspect. T
 
 You can find a link to the image of the menu in its name.
 
-1) [Neo-Geo title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)-
+1) [Neo-Geo title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)- Screen shows you the game console name.
 
-2) [Last Resort title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/LastResort.png)-
+2) [Last Resort title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/LastResort.png)- Title of the game. Sparse pixels appear that come together to form the letters.
 
-3) [Preview](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/initialVid.png)-
+3) [Preview](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/initialVid.png)- Shows you a quick look of the game.
 
 4) [Options](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20Options/GameOptions.png)- 
 
