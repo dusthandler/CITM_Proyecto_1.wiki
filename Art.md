@@ -9,7 +9,42 @@ The plot of the storyline always happens on night and predomine dark tones, perf
 
 ## CONCEPT ART
 
-We found what could be called concept art sketches on one japanese game manual
+We found what could be called concept art sketches on one japanese game manual, nice draws:
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura2.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura1.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura3.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura4.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura5.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura6.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura7.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura8.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura9.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura10.PNG" width="320">
+</p>
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura11.PNG" width="320">
+</p>
+
 
 
 # Sprites
