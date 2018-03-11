@@ -35,7 +35,13 @@ We found what could be called concept art sketches on one japanese game manual, 
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/captura1011.png" width="640">
 
-# Sprites
+# SPRITES
+
+The big deal, we make at the start of the assignment a "howto" to work all groups together and following the same workflow to avoid or improve doubts and several problems.
+
+You can see [there](HowTo)
+
+
 All spritesheets​ as png with transparency: characters, items explosions, etc. This
 should include all animations and be ordered correctly (no memory dumps).
 # Level art
