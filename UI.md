@@ -1,4 +1,4 @@
-#Workflow
+# Workflow
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/last%20resort%20workflow.png)
 
