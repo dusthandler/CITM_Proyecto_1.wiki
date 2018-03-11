@@ -46,9 +46,8 @@ You can find a link to the image of the menu clicking on its name.
 
 - Last Resort
 
-<p align="center">
+
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/1L/Cut/Spritesheet/Tittle%201L.png" width="320">
-</p> <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/2A/Cut/Spritesheet/Tittle%202A.png" width="320">
 </p> 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/3S/Cut/Spritesheet/Tittle%203S.png)
