@@ -198,7 +198,7 @@ However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/last_resort_cartridge_jap.jpg" width="320">
 </p>
 
-### NeoGeo Arcade Console
+### NeoGeo Arcade Cabinet
 ![](http://www.giganteguerreiro.com.br/image/cache/catalog/Maquinas%20completas/NeoGeo%20Desmont%C3%A1vel/neogeo%20g%20001-800x800.jpg)
 
 # History of the game 
