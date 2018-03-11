@@ -30,10 +30,16 @@ sprite_7|Unknown|1|hits|points|Level one final boss. It’s a metal half-skeleto
 sprite|Unknown|2|hits|points|These ships come from the background and they will charge and try to crash into the player.
 sprite|Unknown|2|hits|points|It does a zig-zag trajectory simulating an obstacle. 
 s|Unknown|2|h|p|Spawns from the early ruins of level 2. They will try to collide into the players.
-s|Unknwon|2|h|p|
-s|Unknwon|2|h|p|
-s|Unknwon|2|h|p|
-s|Unknwon|2|h|p|
+s|Gustav|2|h|p|This snakelike enemy will seek the player. Its head is its only weakness.
+s|Unknwon|2|h|p|Acts as a blocker that can shoot. 
+s|Unknwon|2|h|p|These enemies are small turrets located in the walls that are able to shoot. 
+s|Unknwon|2|h|p|This mini tank shoots autotargeted missiles. 
+s|Unknwon|2|h|p|This enemy supports the level two final boss and casts grenades that seek the player.
+s|Unknwon|2|h|p|Level two final boss. It has cannons and a big flamethrower. 
+s|Unknwon|3|h|p|
+s|Unknwon|3|h|p|
+s|Unknwon|3|h|p|
+s|Unknwon|3|h|p|
 
 
  
