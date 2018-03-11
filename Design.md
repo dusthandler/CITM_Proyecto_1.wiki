@@ -9,8 +9,7 @@ objects etc.
 - Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
 
-##Pick-up items
-
+## Pick-up items
 Picture|Name|Description
 -------|----|-----------
 sprite|HPower|This power-up gives the player missiles.
