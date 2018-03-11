@@ -32,9 +32,9 @@ You can find a link to the image of the menu clicking on its name.
 
 10) [Game over](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20over/GameOver.png)- Appears when the player has lost or has completed the game.
 
-11) [Game completed](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd.png) (1rst time)-
+11) [Game completed (1rst time)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd.png) - First final. Reading it you can guess that this is not over.
 
-12,13,14) [Game completed (2nd time)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd2.png)-
+12,13,14) [Game completed (2nd time)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd2.png)-Second final. Explain that the invasion is over but that it may not be the end.
 
 
 - HUD Analysis: each area of the ingame UI explained.
