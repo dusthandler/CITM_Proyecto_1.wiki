@@ -12,7 +12,6 @@ R-Type was a Arcade Game released by **Irem** 5 years before Last Resort and had
 <p align="center">
 <img src="https://images-na.ssl-images-amazon.com/images/I/71l8Z1hOZKL.png" width="320">
 </p>
-![](https://images-na.ssl-images-amazon.com/images/I/71l8Z1hOZKL.png)_R-Type Image._
 
 However the journey it doesn't start with the R-type always known alone, so we have to go back to the Commodore 64 to positioning us in the market.
 The king Denaris is one of the first games of this kind and use the same formula. The pod system is borrowed too, and the game on general aspects is simply the best side scroller shooter of C64 and Rtype clone.
