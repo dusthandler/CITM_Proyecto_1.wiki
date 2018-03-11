@@ -32,7 +32,7 @@ sprite|Z-Power|This pick-up slows down the player's movement.
 ## Enemies
 Picture|Name|Stage|Hits|Points|Description
 ------|----|-----|----|------|-----------
-car_sprite|Unknown|1|1|100|Harmless enemies. They appear at the beginning of the level one. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/blue_car_01.png?raw=true)|Unknown|1|1|100|Harmless enemies. They appear at the beginning of the level one. 
 sprite_2|Unknown|1|1|points|This enemy does nothing but passing through the screen acting as an obstacle. 
 sprite_3|Unknwon|1|hits|points|Travels along a sinusoidal trajectory, acts as an obstacle for the player. 
 sprite_4|Lamella|1|hits|points|Appears in the middle of the screen to impact the player.
