@@ -232,13 +232,13 @@ At the start of the level, you appear in the space and quickly enemies come arou
 
 LEVEL 5 1
 
-Then, you have to keep fighting in the upfront of the space ship until you enter inside it, where you have to keep fighting robots that keep spawning.
+Then, you have to keep fighting in the upfront of the space ship until you enter inside it, where you have to keep fighting robots that keep spawning. 
 
 LEVEL 5 2
 
 LEVEL 5 3
 
-After that, you have to keep going around the spaceship until you reach the motor, that you have to destroy. Once you do that, you have to get throught a Asteroids Cloud until you get to the final boss, which is inside a spaceship corrupted by the virus completely full of enemies.
+After that, you have to keep going around the spaceship until you reach the motor, that you have to destroy. Once you do that, you have to get throught a Asteroids Cloud until you get to the final boss, which is inside a spaceship corrupted by the virus completely full of enemies. The final boss seems like the virus himself. His face look like a reptile and he shoots you spreading bullets and spawns enemies.
 
 FINAL BOSS
 
@@ -256,12 +256,6 @@ In this level design also has seems to do not include any midground too.
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%205/background/Backgroundflore_0001_background0.png.png)
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%205/background)
-
-
-
-
-
-
 
 
 ## Index
