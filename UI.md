@@ -36,10 +36,20 @@ You can find a link to the image of the menu clicking on its name.
 
 12,13,14) [Game completed (2nd time)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd2.png)-Second final. Explain that the invasion is over but that it may not be the end and show the credits.
 
+## Spritesheets of all the UI elements: typos, buttons, bars, icons, etc
 
-- HUD Analysis: each area of the ingame UI explained.
-- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc
+- NeoGeo
 
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Neo%20Geo/Tittle%20Neo%20Geo%20Cut/separated/NEO%20GEO/Spritesheet/Spritesheet.png)
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Neo%20Geo/Tittle%20Neo%20Geo%20Cut/separated/SNK/spritesheet/Spritesheet.png)
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Neo%20Geo/Tittle%20Neo%20Geo%20Cut/separated/MAX%20330%20MEGA%20PRO%20GEAR%20SPEC/Spritesheet/Spritesheet.png)
+
+
+- Last Resort
+
+- Typographies
+
+- Pow bar
 
 ## Index
 
