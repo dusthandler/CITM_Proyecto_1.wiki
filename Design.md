@@ -62,7 +62,8 @@ s|Unknwon|5|h|p|This enemy is a huge ship equipped with a lot of static turrets 
 s|Unknwon|5|h|p|Level five final boss. This boss is supported by a mass of turrets and shoots a laser beam that spreads into eight lasers. 
 
 ## Gameplay
-*Last Resort* has five divided levels. Each level is loaded immediately with action. The player has to break through tons of enemis, including mini-bosses and obstacles, in order to reach the final boss of each level. 
+*Last Resort* has five divided levels. Each level is loaded immediately with action. The player has to break through tons of enemis, including mini-bosses and obstacles, in order to reach the final boss of each level. As well as the enemies, the player has to move properly around the enviroment in order to survive. 
+
 The *High Orbital Unit* helps the main character fight the enemies along the whole game, this orbital unit has its own behavior or can be static depending the player's decision. The ship can be upgraded taking the pick-up items that some enemies drop, the upgrade will depend on which pick-up the player has taken. 
 
 
