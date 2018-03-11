@@ -34,15 +34,15 @@ Picture|Name|Stage|Hits|Points|Description
 ------|----|-----|----|------|-----------
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/blue_car_01.png?raw=true)|Unknown|1|1|100|Harmless enemies. They appear at the beginning of the level one. 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/iron_craw.png?raw=true)|Unknown|1|1|points|This enemy does nothing but passing through the screen acting as an obstacle. 
-![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/common_bee.png?raw=true)|Unknwon|1|hits|points|Travels along a sinusoidal trajectory, acts as an obstacle for the player. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/dancer.png?raw=true)|Unknwon|1|hits|points|Travels along a sinusoidal trajectory, acts as an obstacle for the player. 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/lamella.png?raw=true)|Lamella|1|hits|points|Appears in the middle of the screen to impact the player.
-![]()|Unknown|1|hits|points|The second boss of the first level. This tank two turrets, one bigger than the other, that shoot the player. It moves along the road in order to follow the player. 
-![]()|Metal Bee|1|hits|points|This bee tracks your position in order to hunt the players.
-![]()|Unknown|1|hits|points|Appears during the fight with the level one final boss. Chases the players in order to take you down. 
-![]()|Brucken|1|hits|points|Level one final boss. It’s a metal half-skeleton robot that throws common projectiles, a laser beam from the crotch and also will try to tackle the players.
-![]()|Unknown|2|hits|points|These ships come from the background and they will charge and try to crash into the player.
-![]()|Unknown|2|hits|points|It does a zig-zag trajectory simulating an obstacle. 
-![]()|Unknown|2|h|p|Spawns from the early ruins of level 2. They will try to collide into the players.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/tank.png?raw=true)|Unknown|1|hits|points|The second boss of the first level. This tank two turrets, one bigger than the other, that shoot the player. It moves along the road in order to follow the player. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/bee.png?raw=true)|Metal Bee|1|hits|points|This bee tracks your position in order to hunt the players.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/Minion.png)|Unknown|1|hits|points|Appears during the fight with the level one final boss. Chases the players in order to take you down. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/Boss%20Lvl%201.png?raw=true)|Brucken|1|hits|points|Level one final boss. It’s a metal half-skeleton robot that throws common projectiles, a laser beam from the crotch and also will try to tackle the players.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/enemy01_lvl2.png?raw=true)|Unknown|2|hits|points|These ships come from the background and they will charge and try to crash into the player.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/power_up_dropper.png?raw=true)|Unknown|2|hits|points|It does a zig-zag trajectory simulating an obstacle. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/enemy_02.png?raw=true)|Unknown|2|h|p|Spawns from the early ruins of level 2. They will try to collide into the players.
 ![]()|Gustav|2|h|p|This snakelike enemy will seek the player. Its head is its only weakness.
 ![]()|Unknwon|2|h|p|Acts as a blocker that can shoot. 
 ![]()|Unknwon|2|h|p|These enemies are small turrets located in the walls that are able to shoot. 
