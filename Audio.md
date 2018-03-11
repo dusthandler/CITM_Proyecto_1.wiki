@@ -2,7 +2,7 @@
 
 Composers: Toshio Shimizu, Yasuo Yamate
 
-|Level| Music                   |Image of when it starts  | 
+|Level| Music                   |Image | 
 |:----| :---------------------- |:-----:|
 |Neo-Geo|[Intro Neo-Geo](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg) |![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)       |
 |Last Resort|  [Last Resort](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/02-LAST-RESORT-TITLE.ogg) | ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/LastResort.png) |
