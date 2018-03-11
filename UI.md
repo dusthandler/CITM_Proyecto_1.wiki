@@ -41,10 +41,15 @@ You can find a link to the image of the menu clicking on its name.
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/HUD.png" width="720"> 
 
 1- Player and points 
+
 2- Lives
+
 3- Highscore  
+
 4- Insert coin (notes that there is the possibility of adding another player, this disappears and is changed by player 2 if 2 players play) 
+
 5- power 
+
 6- Credit to continue
 
 ## Spritesheets of all the UI elements
