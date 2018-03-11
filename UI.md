@@ -8,7 +8,31 @@ The score, lives, player and POW menus have a technological/futuristic aspect. T
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/all%20ui.png)
 
-9) The "continue Screen" use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
+You can find a link to the image of the menu in its name.
+
+1) [Neo-Geo title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)-
+
+2) [Last Resort title](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/LastResort.png)-
+
+3) [Preview](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/initialVid.png)-
+
+4) [Options](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20Options/GameOptions.png)- 
+
+5) [Tutorial](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Tutorial/lresort007.png)-
+
+6) [Game](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/game%20ui.png)- 
+
+7) [Stage clear](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Stages/Stage1.png)-
+
+8) [Hightscores](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Highscores/Highscore.png)-
+
+9) [Continue](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Continue/Continue0.png)- Use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
+
+10) [Game over](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20over/GameOver.png)- 
+
+11) Game completed (1rst time)-
+
+12,13,14) Game completed (2nd time)-
 
 Highscore screen
 
