@@ -37,9 +37,9 @@
 |Level 5 1/2 |[Don't Touch Me Baby](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5.png) |
 |Level 5 2/2|[Fear](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5_pt2.png) |
 |Level 5 - Boss|[Legend Of The King](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage5.png) |
-|Continue|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Continue.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Continue.png)|
-|Ending|[The Sunset Sky Part II](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Ending.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/GameOver.png)|
-|High Score|[ Flower Dancing ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/HighScore.png)|
+|Continue|[Continue](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/Continue.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Continue.png)|
+|Ending|[The Sunset Sky Part II](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/08-THE-SUNSET-SKY-PART-II-LAST-STAGE-CLEAR-_-ENDING-.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/GameOver.png)|
+|High Score|[ Flower Dancing ](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/HighScore.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/HighScore.png)|
 
 #  SFX 
 
