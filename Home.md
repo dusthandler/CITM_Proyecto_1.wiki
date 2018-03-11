@@ -1,8 +1,10 @@
 
 ***
-
 # LAST RESORT 
-### Tribute from Circus Games
+
+<p align="center">
+  <b>Tribute From Circus Games</b><br>
+</p>
 
 <p align="center">
 <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/14/Last_Resort_Neo_Geo_cover.jpg/250px-Last_Resort_Neo_Geo_cover.jpg" width="400">
