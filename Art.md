@@ -143,13 +143,13 @@ This mid-boss is disc-formed and it opens to shoot you. It shoots lasers and spa
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/level3_2.png" width="320">
 </p
 
-When you defeated this boss, the sky turns into red and the level final boss appears. First, you have to fight against his stage 1, this stage spans enemies and shoot you rockets and bullets, and for beat it you’ll have to shoot him right in the knee.
+When you defeated this boss, the sky turns into red and the level final boss appears. It’s a giant robot which has canons in its arms.  First, you have to fight against his stage 1, this stage spawns enemies and shoots you rockets and bullets, and for beat it you’ll have to shoot him right in the knee.
 
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/level3_3.png" width="320">
 </p
 
-The last fight of the level is against his stage 2. This stage will shoot you rockets and lasers, and you have to shoot his eye to beat him.
+The last fight of the level is against his stage 2. This stage will shoot you rockets and lasers and continues spawning enemies, and you have to shoot his eye to beat him.
 
 ### And the tilemaps here:
 In this level design we do not find any midground, however, it's have sea or "river" waves and so on.
@@ -168,7 +168,18 @@ this level does not have tilemap here
 
 * ## Level 4:
 
-(general captures here)
+Level 4: Volcanic Lair
+You appear in a robotic cave with magma at the background. Flying robots and mechanic spiders spawns and you have to defeat them. 
+VOLCANIC CAVE 1
+After a while, you’ll find platforms that open themselfs and shoot, they are unkillable so you’ll have to avoid their shots. If you shot them, they’ll close shortly.
+VOLCANIC CAVE 2
+Then, you’ll find a giant rotating ball, and when you pass throught it, you’ll start to find enemy towers .
+VOLCANIC CAVE 3
+After a while avoiding this towers, you’ll reach a moving platforms zone which you’ll have to avoid too, where the background turns into a completely mechanical wall. Then, you’ll arrive to new enemies. 
+VOLCANIC CAVE 4
+When you defeat them, you’ll have to enter in a room where you’ll have to fight against a boss. This boss is cercled-form who expands vertically and shoot you bullets and homing spheres and spawns enemies.
+BOSS 
+
 
 (level description here)
 
