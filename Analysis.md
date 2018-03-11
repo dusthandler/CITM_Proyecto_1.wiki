@@ -3,7 +3,7 @@
 1. [Genre](#genre)
 1. [Similar Games](#similar-games)
 1. [Curiosities](#curiosities)
-1. [Technical Profile](#technical-Profile)
+1. [Technical Profile](#technical-profile)
 1. [History of the game](#history-of-the-game)
 1. [Sources](#sources)
 
