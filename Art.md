@@ -18,10 +18,7 @@ We found what could be called concept art sketches on one japanese game manual, 
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura1.PNG" width="320">
 </p>
 <p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura3.PNG" width="320">
-</p>
-<p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura4.PNG" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura34.png" width="640">
 </p>
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura5.PNG" width="320">
