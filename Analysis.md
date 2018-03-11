@@ -1,11 +1,11 @@
 # General Analysis
 ## Page Content:
-1. [Genre](#Genre)
-1. [Similar Games](#Similar-games)
-1. [Curiosities](#Curiosities)
-1. [Technical Profile](#Technical-Profile)
-1. [History of the game](#History-of-the-game)
-1. [Sources](#Sources)
+1. [Genre](#genre)
+1. [Similar Games](#similar-games)
+1. [Curiosities](#curiosities)
+1. [Technical Profile](#technical-Profile)
+1. [History of the game](#history-of-the-game)
+1. [Sources](#sources)
 
 ## Genre
 [Last Resort](https://github.com/dusthandler/CITM_Proyecto_1/wiki) is a Science Fiction Shot 'Em Up and Bullet Hell Side-Scroller Arcade Game. The game is developed on a futuristic enviorement where humans have Flying War Machines. As a Shot 'Em Up game, you'll have to fight lots of enemys, most of them dying in one or two hits, and as a Bullet Hell, you'll have to have a lot of reflexes and be dodging all the time if you want to survive.
