@@ -24,6 +24,10 @@ sprite_2|Unknown|1|1|points|This enemy does nothing but passing through the scre
 sprite_3|Unknwon|1|hits|points|Travels along a sinusoidal trajectory, acts as an obstacle for the player. 
 sprite_4|Lamella|1|hits|points|Appears in the middle of the screen to impact the player.
 sprite_tank|Unknown|1|hits|points|The second boss of the first level. This tank two turrets, one bigger than the other, that shoot the player. It moves along the road in order to follow the player. 
+sprite_5|Metal Bee|1|hits|points|This bee tracks your position in order to hunt the players.
+sprite_6|Unknown|1|hits|points|Appears during the fight with the level one final boss. Chases the players in order to take you down. 
+sprite_7|Unknown|1|hits|points|Level one final boss. It’s a metal half-skeleton robot that throws common projectiles, a laser beam from the crotch and also will try to tackle the players.
+
  
 
 
