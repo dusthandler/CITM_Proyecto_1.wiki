@@ -2,7 +2,6 @@
 
 ***
 
-# Design
 ## Page Content:
 * [Narrative Structure](#narrative-structure)
 * [Pick-Up Items](#pick-up-items)
@@ -10,6 +9,10 @@
 * [GamePlay](#gameplay)
 * [Controls](#controls)
 * [Sources](#sources)
+
+***
+
+# Design
 
 ### Narrative Structure
 
@@ -37,7 +40,6 @@ sprite|Z-Power|This pick-up slows down the player's movement.
 Picture|Name|Stage|Hits|Points|Description
 ------|----|-----|----|------|-----------
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/blue_car_01.png?raw=true)|Car|1|1|100|Harmless enemies. They appear at the beginning of the level one. 
-![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/common_bee.png?raw=true)|Unknown|1|1|100|This enemy does nothing but passing through the screen acting as an obstacle. 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/iron_craw.png?raw=true)|Iron Craw|1|50|1000|The first boss from the level one, it has 2 stages: the first one throws you grenades until he loses his both hands (not at the same time), after that he tries to knock the players off.  
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/dancer.png?raw=true)|Oscilatory|1|5|500|Travels along a sinusoidal trajectory, acts as an obstacle for the player. 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/lamella.png?raw=true)|Lamella|1|1|100|Appears in the middle of the screen to impact the player.
