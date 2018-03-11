@@ -201,7 +201,7 @@ However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45
 ## NeoGeo Home AES console controls
 
 <p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/last_resort_cartridge_jap.jpg" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/neogeoController.jpg" width="320">
 </p>
 
 # History of the game 
