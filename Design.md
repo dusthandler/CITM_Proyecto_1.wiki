@@ -54,7 +54,8 @@ s|Unknwon|5|h|p|These enemies move around, when they are nearby the player they 
 s|Unknwon|5|h|p|When spawns remains inmobile shooting laser beams. 
 s|Unknwon|5|h|p|Act as an obstacle.
 s|Unknwon|5|h|p|Appears like a wall and shoots, act as a blocker as well. 
-s|Unknwon|5|h|p|
+s|Unknwon|5|h|p|This enemy is a huge ship equipped with a lot of static turrets along its surface. Also shoots huge laser beams and huge missiles. 
+s|Unknwon|5|h|p|Level 5 final boss. 
 
 
 
