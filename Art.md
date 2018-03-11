@@ -1,6 +1,9 @@
 # Mood Analysis
 Last Resort's mood is a very clear futuristic apocalyptic sci-fi(science fiction). In addition, in some levels have sad or epic tones. 
-Obviously, as an arcade game it's made as with pixel art, and as a sci-fi, it have a very important technological theme, so the game shows a lot of spaceships, turrets and robots
+Obviously, as an arcade game it's made as with pixel art, and as a sci-fi, it have a very important technological theme, so the game shows a lot of spaceships, turrets and robots.
+In this game we can see impressive pixel art although for the age the game was released. The atmosphere and graphics we think drink directly of its contemporary pop culture of the 70-90s.
+Keeping in mind the clearly storyline of the game plot, we move to a post-apocalyptic-cyberpunk theme and if we compare the other similar games of the moment, this game contrast of the others with one awesome visual section.
+The plot of the storyline always happens on night and predomine dark tones, perfect to transmit the big danger wich the humanity stands on.
 
 CONCEPT ART HERE
 -------------------------------------------------------------
