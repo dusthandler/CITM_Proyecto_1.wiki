@@ -88,6 +88,35 @@ The final boss consists of a half-destroyed metal skeleton. His most powerful we
 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%201/Background/lvl1_fgTileMap_NeverStatic_roadStreetlightsAllMinIntensity.png)
 
+* And full spritesheets [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%201/Background)
+
+* ## Level 2: Flooded Wasteland
+
+(general captures here)
+
+At the beginning of the stage you can appreciate how the previous stage city has been flooded and destroyed. It is raining and new enemies eventually will show up in waves.
+Like the previous level, you will have to fight stronger enemies and in this case are the large flying snakelike robots. These are invulnerable to your shots all over their body but their head when it opens. Before reaching the second part of this level, you will encounter a mass of enemies and more attackers. 
+The second part consists of the city ruins where you’ll find enemies attached to walls besides the common level two enemies and small tank that shoot autotargeted missiles. 
+Finally, the boss is a flooded trash heap that looks like an engine. This boss has a big flamethrower besides his common weapons that shoot green projectiles. Before the fight, two enemies come at a huge speed from the be behind to support the final enemy. These supporters cast grenades that follow your position and they seem to heal the boss. 
+
+### And the tilemaps here:
+* Background tilemap:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%202/Background_2.png)
+
+* MidGround tilemap: 
+In this level the midground is composed by par and non pair rain particle effects
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%202/Rain_Pair_Anim.png) 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%202/Rain_Non_Pair_Anim.png) 
+
+* ForeGround tilemap:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%202/Foreground_2.png)
+
+* And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%202)
+
+
 
 
 
