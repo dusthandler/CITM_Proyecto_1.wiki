@@ -9,7 +9,7 @@ The plot of the storyline always happens on night and predomine dark tones, perf
 
 ## CONCEPT ART
 
-We found what could be called concept art sketches on one japanese game manual, nice draws:
+We found what could be called concept art sketches on one japanese [game manual pdf](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/manual/Last_Resort_1994_SNK_JP.pdf), nice draws:
 
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura2.PNG" width="320">
@@ -45,7 +45,21 @@ And you can see ALL the sprites and spritesheets [here](https://github.com/dusth
 
 # Level art
 
-Analysis of each level art and it’s tileset ready to be used as a png.
+## Narrative Structure
+
+Many years in the future, the human race has finally figured out how to settle colonies in the space. Nevertheless, a mysterious virus attacks the primary computer operating the first mankind space station, causing all their automated machines and other humans to turn against them. 
+The infected computer ends up attacking the Earth. Humans last hope remains in sending someone in the helm of an advanced fighting ship that is immune to getting this virus. 
+
+## Alternative narrative
+
+“It is the not too distant future. Humanity has created a utopian world based on industrialism and expansion... but it would not last. Politics and the need for power have corrupted the world's leaders, and invaders from other worlds have taken the opportunity to destroy the world. The once great human cities have been destroyed and only a few patches of human existence remain. Some freedom fighters still exist, and now they fly their ships into enemy territory to defeat the aliens and save the world.” (Sub Sane, 2005)
+
+
+* Level 1
+
+(general capture level 1)
+
+
 
 
 
