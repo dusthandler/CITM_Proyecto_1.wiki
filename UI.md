@@ -2,6 +2,8 @@
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/last%20resort%20workflow.png)
 
+## Menus
+
 The score, lives, player and POW menus have a technological/futuristic aspect. They try to transmit an alien/robotic invasion context and he does it using blue and silver tones, representative cold colors of intelligence and technology.
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/all%20ui.png)
