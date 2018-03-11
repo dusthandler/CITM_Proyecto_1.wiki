@@ -7,8 +7,12 @@
 1. [History of the game](#history-of-the-game)
 1. [Sources](#sources)
 
+***
+
 ## Genre
 [Last Resort](https://github.com/dusthandler/CITM_Proyecto_1/wiki) is a Science Fiction Shot 'Em Up and Bullet Hell Horizontal Side-Scroller Arcade Game. The game is developed on a futuristic enviorement where humans have Flying War Machines. As a Shot 'Em Up game, you'll have to fight lots of enemys, most of them dying in one or two hits, and as a Bullet Hell, you'll have to have a lot of reflexes and be dodging all the time if you want to survive.
+
+***
 
 ## Similar games
 Last Resort was mainly inspired on one of the previous big exists of the industry, R-Type.
@@ -72,6 +76,8 @@ However the journey it doesn't start with the R-type always known alone, so we h
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/similar_games3.jpg" width="320">
 </p>
 
+***
+
 ## Curiosities
 
 In this legendary side scroller shooter, we found direct influencies of the manga and anime Akira. The developers drinks directly of its influence.
@@ -95,6 +101,7 @@ like on the first level, the implemented color palette its the same.
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/akira3.png" width="480">
 </p>
 
+***
 
 # Technical profile
 ## CPU
@@ -201,6 +208,8 @@ However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45
 ### NeoGeo Arcade Cabinet
 ![](http://www.giganteguerreiro.com.br/image/cache/catalog/Maquinas%20completas/NeoGeo%20Desmont%C3%A1vel/neogeo%20g%20001-800x800.jpg)
 
+***
+
 # History of the game 
 Last Resort was released and published by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
 SNK is a videogame company was used to be very successfull. They created NeoGeo System for arcade games in 1992, and two years later, they bringed NeoGeo System CD to homes all across Japan. And in 1995, also in USA.
@@ -214,10 +223,7 @@ Versions:
 
 The game's plot address about a computer revolution attack in a far future. Humans have developed technology for space colonization but a virus infects all computers, including the Earth's defence, to make a war againts humans.
 
-# Sources
-[Last Resort Wikipedia](https://en.wikipedia.org/wiki/Last_Resort_(video_game))
-
-[Last Resort Arcade History](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)
+***
 
 # Index
 
@@ -232,3 +238,25 @@ The game's plot address about a computer revolution attack in a far future. Huma
 [Art](Art)
 
 [How to extract sprites](HowTo)
+
+***
+
+# Sources
+[Last Resort Wikipedia](https://en.wikipedia.org/wiki/Last_Resort_(video_game))
+
+[Last Resort Arcade History](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)
+
+[hardCore gaming review](http://www.hardcoregaming101.net/last-resort)
+
+[hardCore gaming review](http://www.hardcoregaming101.net/last-resort)
+
+[Similar Games](http://nukesandknives.blogspot.com.es/2014/03/r-type-and-assault-of-familiars.html)
+
+[Last Resort And Manga influences](http://www.culturaneogeo.com/manga3.htm#resort)
+
+[review](http://www.culturaneogeo.com/reviews/lastresortrev.htm)
+
+
+
+
+
