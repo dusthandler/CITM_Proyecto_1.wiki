@@ -6,8 +6,8 @@
     * [Level 1](#level-1-city-wasteland)
     * [Level 2](#level-2-flooded-wasteland)
     * [Level 3](#level-3-cave-lair)
-    * [Level 4](#level-4)
-    * [Level 5](#level-5)
+    * [Level 4](#level-4-volcanic-lair)
+    * [Level 5](#level-5-outer-space)
 1. [Sources](#sources)
 
 # Mood Analysis
