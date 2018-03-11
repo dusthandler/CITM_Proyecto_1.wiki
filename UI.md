@@ -16,7 +16,7 @@ You can find a link to the image of the menu in its name.
 
 3) [Preview](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/initialVid.png)- Shows you a quick look of the game.
 
-4) [Options](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20Options/GameOptions.png)- 
+4) [Options](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20Options/GameOptions.png)- Let the player choose the difficulty, the amount of continues and test de sound.
 
 5) [Tutorial](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Tutorial/lresort007.png)-
 
