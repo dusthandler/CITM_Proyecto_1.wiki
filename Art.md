@@ -230,17 +230,25 @@ Part2 (boss aproximation):
 
 At the start of the level, you appear in the space and quickly enemies come around. After a couple of seconds a giant spaceship appears from upside the screen and start shooting you bullets. You have to shoot the downside of the spaceship down while more enemies continues appearing. Once you defeat it, the spaceship goes down while shoots big bullets to you with its drive.
 
-LEVEL 5 1
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/Level%205%201.jpg" width="320">
+</p>
 
 Then, you have to keep fighting in the upfront of the space ship until you enter inside it, where you have to keep fighting robots that keep spawning. 
 
-LEVEL 5 2
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/Level%205%202.jpg" width="320">
+</p>
 
-LEVEL 5 3
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/Level%205%203.jpg" width="320">
+</p>
 
 After that, you have to keep going around the spaceship until you reach the motor, that you have to destroy. Once you do that, you have to get throught a Asteroids Cloud until you get to the final boss, which is inside a spaceship corrupted by the virus completely full of enemies. The final boss seems like the virus himself. His face look like a reptile and he shoots you spreading bullets and spawns enemies.
 
-FINAL BOSS
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/FINAL%20BOSS.jpg" width="320">
+</p>
 
 ### And the tilemaps here:
 In this level design also has seems to do not include any midground too.
@@ -257,6 +265,9 @@ In this level design also has seems to do not include any midground too.
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%205/background)
 
+## Sources
+
+[Manual JAP](https://archive.org/details/neogeomanuals)
 
 ## Index
 
