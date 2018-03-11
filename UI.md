@@ -3,10 +3,10 @@
 ***
 
 ## Page Content
-1. [WorkFlow](#workflow)
-1. [Menus](#menus)
-1. [HUD](#hud)
-1. [SpriteSheets of all UI elements](#spritesheets-of-all-the-ui-elements)
+* [WorkFlow](#workflow)
+* [Menus](#menus)
+* [HUD](#hud)
+* [SpriteSheets of all UI elements](#spritesheets-of-all-the-ui-elements)
 
 
 ## Workflow
