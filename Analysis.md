@@ -214,7 +214,7 @@ It was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, 
 Versions:
 * Its first release was in March 23rd of 1992 in USA, and in April 24th of the same year in Japan on Neo Geo System.
 * Afterwards, it was ported to PS2, PSP and Wii on 2008 and 2009. 
-* And the last year, in 2017, it was released worldwide for PS4, Xbox One and Nintendo Switch.
+* And the last year, in 2017, the studio named Hamster Corporation was responsible of the release Last Resort worldwide for PS4, Xbox One and Nintendo Switch.
 
 The game's plot address about a computer revolution attack in a far future. Humans have developed technology for space colonization but a virus infects all computers, including the Earth's defence, to make a war againts humans.
 
