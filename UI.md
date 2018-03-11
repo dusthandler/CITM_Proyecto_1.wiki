@@ -43,11 +43,7 @@ You can find a link to the image of the menu clicking on its name.
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Neo%20Geo/Tittle%20Neo%20Geo%20Cut/separated/SNK/spritesheet/Spritesheet.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Neo%20Geo/Tittle%20Neo%20Geo%20Cut/separated/MAX%20330%20MEGA%20PRO%20GEAR%20SPEC/Spritesheet/Spritesheet.png" width="320">
 
-
-
-
 - Last Resort
-
 
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/1L/Cut/Spritesheet/Tittle%201L.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/2A/Cut/Spritesheet/Tittle%202A.png" width="320">
