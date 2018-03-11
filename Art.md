@@ -116,6 +116,27 @@ In this level the midground is composed by par and non pair rain particle effect
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%202)
 
+* ## Level 3: Cave Lair
+
+(general captures here)
+
+(level description here)
+
+### And the tilemaps here:
+In this level design we do not find any midground, however, it's have sea or "river" waves and so on.
+* Background tilemap:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%203/Background_3.png)
+
+* MidGround tilemap: 
+this level does not have tilemap here
+
+* ForeGround tilemap:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%203/Foreground_3.png)
+
+* And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%203)
+
 
 
 
