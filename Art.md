@@ -39,7 +39,7 @@ We found what could be called concept art sketches on one japanese game manual, 
 
 The big deal, the 95% of the efforts and time of the assignment is here. We make at the start of the assignment a "howto" to work all groups together and following the same workflow to avoid or improve doubts and several problems.
 
-You can see [there](HowTo)
+You can see the how to tutorial [here](HowTo)
 
 And you can see ALL the sprites and spritesheets [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Barcelona) and [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa)
 
