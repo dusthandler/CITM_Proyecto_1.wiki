@@ -196,7 +196,7 @@ When you defeat them, you’ll have to enter in a room where you’ll have to fi
 
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/Boss%20level%204.jpg" width="320">
-</p
+</p>
 
 ### And the tilemaps here:
 In this level design also has seems to do not include any midground too.
