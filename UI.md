@@ -36,7 +36,7 @@ You can find a link to the image of the menu clicking on its name.
 
 12,13,14) [Game completed (2nd time)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd2.png)-Second final. Explain that the invasion is over but that it may not be the end and show the credits.
 
-## Spritesheets of all the UI elements: typos, buttons, bars, icons, etc
+## Spritesheets of all the UI elements
 
 - NeoGeo
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Neo%20Geo/Tittle%20Neo%20Geo%20Cut/separated/NEO%20GEO/Spritesheet/Spritesheet.png" width="320"> 
@@ -61,10 +61,8 @@ You can find a link to the image of the menu clicking on its name.
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Title%20screen/Tittle%20Last%20Resort/Tittle%20Last%20Resort%20Cut/SNK_CORPORATION_1992/SNK_CORPORATION_1992.png" width="320">
 </p> 
 
-
-
-
 - Typographies
+
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI%20spritesheed/UiSpritesheed.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/continue.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/GameOver.png" width="320">
