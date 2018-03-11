@@ -38,7 +38,7 @@ You can find a link to the image of the menu clicking on its name.
 
 ## HUD
 
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/HUD.png" width="320"> 
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/HUD.png" width="720"> 
 
 ## Spritesheets of all the UI elements
 
