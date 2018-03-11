@@ -151,8 +151,6 @@ When you defeated this boss, the sky turns into red and the level final boss app
 
 The last fight of the level is against his stage 2. This stage will shoot you rockets and lasers and continues spawning enemies, and you have to shoot his eye to beat him.
 
-BOSS level 3 2
-
 ### And the tilemaps here:
 In this level design we do not find any midground, however, it's have sea or "river" waves and so on.
 * Background tilemap:
@@ -172,23 +170,33 @@ this level does not have tilemap here
 
 You appear in a robotic cave with magma at the background. Flying robots and mechanic spiders spawns and you have to defeat them. 
 
-VOLCANIC CAVE 1
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/VOLCANIC%20CAVE%201.jpg" width="320">
+</p
 
 After a while, you’ll find platforms that open themselfs and shoot, they are unkillable so you’ll have to avoid their shots. If you shot them, they’ll close shortly.
 
-VOLCANIC CAVE 2
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/VOLCANIC%20CAVE%202.jpg" width="320">
+</p
 
 Then, you’ll find a giant rotating ball, and when you pass throught it, you’ll start to find enemy towers.
 
-VOLCANIC CAVE 3
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/VOLCANIC%20CAVE%203.jpg" width="320">
+</p
 
 After a while avoiding this towers, you’ll reach a moving platforms zone which you’ll have to avoid too, where the background turns into a completely mechanical wall. Then, you’ll arrive to new enemies. 
 
-VOLCANIC CAVE 4
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/VOLCANIC%20CAVE%204.jpg" width="320">
+</p
 
 When you defeat them, you’ll have to enter in a room where you’ll have to fight against a boss. This boss is cercled-form who expands vertically and shoot you bullets and homing spheres and spawns enemies.
 
-BOSS 
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/Boss%20level%204.jpg" width="320">
+</p
 
 ### And the tilemaps here:
 In this level design also has seems to do not include any midground too.
