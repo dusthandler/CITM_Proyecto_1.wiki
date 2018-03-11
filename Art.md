@@ -166,7 +166,7 @@ this level does not have tilemap here
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%203)
 
-* ## Level 4:
+* ## Level 4: Volcanic Lair
 
 You appear in a robotic cave with magma at the background. Flying robots and mechanic spiders spawns and you have to defeat them. 
 
@@ -226,9 +226,21 @@ Part2 (boss aproximation):
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%204/Background)
 
-* ## Level 5:
+* ## Level 5: Outer Space
 
 At the start of the level, you appear in the space and quickly enemies come around. After a couple of seconds a giant spaceship appears from upside the screen and start shooting you bullets. You have to shoot the downside of the spaceship down while more enemies continues appearing. Once you defeat it, the spaceship goes down while shoots big bullets to you with its drive.
+
+LEVEL 5 1
+
+Then, you have to keep fighting in the upfront of the space ship until you enter inside it, where you have to keep fighting robots that keep spawning.
+
+LEVEL 5 2
+
+LEVEL 5 3
+
+After that, you have to keep going around the spaceship until you reach the motor, that you have to destroy. Once you do that, you have to get throught a Asteroids Cloud until you get to the final boss, which is inside a spaceship corrupted by the virus completely full of enemies.
+
+FINAL BOSS
 
 ### And the tilemaps here:
 In this level design also has seems to do not include any midground too.
