@@ -103,15 +103,107 @@ like on the first level, the implemented color palette its the same.
 
 ## Memory
 ### RAM:
-* Working RAM: 64 KB
-* Video RAM: 68 KB
-* Z80 RAM: 2 KB
-* Memory Card: 8kb
+* RAM: 214 KB SRAM
+
+    * Main 68000 RAM: 64 KB (32 KB SRAM ×2)
+   *  Video RAM: 84 KB SRAM
+       *  Main VRAM: 64 KB (32 KB SRAM ×2)
+       *  Palette memory: 16 KB (8 KB SRAM ×2)
+       *  Fast video sprite RAM: 4 KB (2 KB SRAM ×2)
+    * Z80 sound RAM: 2 KB SRAM
+    * Battery-backup save NVRAM: 64 KB SRAM
+
+* On-board ROM: 512 KB
+
+    * Zoom look-up table: 128 KB
+    * Fix layer graphics: 128 KB
+    * Z80 sound: 128 KB
+    * 68000 BIOS: 128 KB
+
 
 ## Video Settings
-* Original Resolution: 320x224 on NTSC and 320x256 on PAL, so it was moved on 4:3.
-* 65.536 colors.
-* 3 scrolls moving at the same time.
+
+The custom chipset implemented by SNK allow to draw sprites in vertical strips of 16 pixels wide, can draw 96 sprites per scanline and 380 sprites at a time on screen. The neogeo system does not use tilemap backgrounds layers, instead it has a non scrolling tilemap called "the fix layer", by laying multiple sprites side by side, the sistem simulates a tilemap background. The sprite systems represents one more step between sprites and tilemaps. This subject we make us crazy on the extraction process of the sprites and "tilemaps".
+
+* GPU chipset:[27]
+       *  SNK LSPC2-A2 (line sprite generator & VRAM interface) @ 24 MHz
+        * SNK PRO-B0 (palette arbiter)
+        * SNK PRO-A0, NEO-B1, NEO-GRC
+    * GPU graphics data bus: 24-bit 
+    * Display resolution: 320×224 px (many games only use the centermost 304 px), progressive scan
+   *  Color palette: 65,536 (16-bit) (not RGB565, but RGB666, where the lowest bit of each channel is shared with one bit)[26]
+    * Maximum colors on screen: 4096 (12-bit)
+    * Maximum sprites on screen: 380
+    * Minimum sprite size: 16×16 px
+    * Maximum sprite size: 16×512 px
+    * Maximum sprites per scanline: 96
+    * Maximum sprite pixels per scanline: 1536 px
+    * Static tilemap plane: 1 (512×256 px fix layer)
+    * Scrolling tilemap planes: 1-3 (optional, using sprites), with line & column scroll effects[26][32]
+    * Aspect ratio: 4:3
+    * A/V output: RF, composite video/RCA audio, RGB (with separate 21 pin RGB cable FCG-9, or European standard RGB SCART cable).
+
+## Sound
+
+Utilises a onboard Yamaha YM2610 sound chip and can achieve 15 channels of sound.
+
+* 4 concurrent FM channels (voices), four operators per channel
+* 3 SSG channels
+* 1 programmable noise channel
+* ADPCM-A: 6 ADPCM channels, 18.5 kHz sampling rate, 12-bit audio depth
+* ADPCM-B: 1 ADPCM channel, 1.85–55.5 kHz sampling rate, 16-bit audio depth
+* 2 interval timers
+* 1 low frequency oscillator (LFO)
+* Sound/Work RAM: 2KB
+* Sound ROM: 128 KB on-board (only less than 32 KB used), up to 512 KB sound ROM on cartridges
+
+## Other Specs
+
+* Power
+
+    Source: separate DC 5 V (older systems) and DC 9 V adapter (newer systems).
+    Consumption: 8 W older Systems, 5 W newer Systems
+
+* Dimensions
+
+    Console: 325 mm (width) × 237 mm (depth) × 60 mm (height).
+    Controller: 280 mm (width) × 190 mm (depth) × 95 mm (height).
+
+* Neo Geo Memory Card
+
+    Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec memory. Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
+
+* Arcade storage
+
+    Removable memory card: 68-pin. Cartridge is composed of 2 PCBs.
+
+## Cartridges
+
+The specifications for the size of the roms are 330megabits, for this reason at init the system is displayed a splash screen showing this message:
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/neogeoMemoryCard.jpg" width="320">
+</p>
+However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45MB for the game, this is because later the storage was improved throught new technology of memory called "Bank Switching", increasing the original storage to one maximum of 1 gigabit (128MB). This news cartridges shows after splash screen a new message displaying "Giga Power" denoting its improved performance. 
+
+ and is the first console to implement a removable memory card for saved games.
+* Memory Card
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/neogeoMemoryCard.jpg" width="320">
+</p>
+
+* Game cartridge (and unbox)
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/last_resort_cartridge_jap.jpg" width="320">
+</p>
+
+## NeoGeo Home AES console controls
+
+The Aes (arcade entretainment system) 
+
+
+
 
 # History of the game 
 Last Resort was released by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
