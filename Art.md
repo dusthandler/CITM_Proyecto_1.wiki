@@ -27,10 +27,7 @@ We found what could be called concept art sketches on one japanese game manual, 
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura5.PNG" width="320">
 </p>
 <p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura6.PNG" width="320">
-</p>
-<p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura7.PNG" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura67.png" width="640">
 </p>
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura8.PNG" width="320">
@@ -39,13 +36,7 @@ We found what could be called concept art sketches on one japanese game manual, 
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura9.PNG" width="320">
 </p>
 <p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura10.PNG" width="320">
-</p>
-<p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/Captura11.PNG" width="320">
-</p>
-
-
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/captura1011.png" width="640">
 
 # Sprites
 All spritesheets​ as png with transparency: characters, items explosions, etc. This
