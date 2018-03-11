@@ -1,3 +1,7 @@
+[Return to home](Home)
+
+***
+
 # Design
 ## Page Content:
 1. [Narrative Structure](#narrative-structure)
