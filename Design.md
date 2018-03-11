@@ -57,12 +57,12 @@ Picture|Name|Stage|Hits|Points|Description
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/golden_robot_body.png?raw=true) ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/golden_robot_legs.png?raw=true)|Unknwon|3|h|p|Level three final boss.  In the first stage the player fights against the robot’s leg which has its weakness on its knees which also shoot a laser beam and autotargeted missiles, also has a gun that shoots bomber ships. The second stages consist on the robot’s upper side, it shoots autotargeted missiles from the chest and opens its eye which is its only weakness point. 
 ![]()|Unknwon|4|h|p|These enmies walk towards the player and jumps into him.
 ![]()|Unknwon|4|h|p|Acts as a blocker to the player and shoots lasers breams when it opens.
-![]()|Red Bug|4|h|p|Move towards the player, when they are close enough they act as a turret. 
-![]()|Unknwon|4|h|p|This enemy has laser turrets attached all over its surface.
-![]()|Unknwon|4|h|p|Obstacle that moves up and down. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/RedBugLVL4.png?raw=true)|Red Bug|4|h|p|Move towards the player, when they are close enough they act as a turret. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/BigRotaryLVL4.png?raw=true)|Unknwon|4|h|p|This enemy has laser turrets attached all over its surface.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/EmergingCylinderLVL4.png?raw=true)|Unknwon|4|h|p|Obstacle that moves up and down. 
 ![]()|Unknwon|4|h|p|This mine will pursuit the player until it is nearby to explode. 
-![]()|Unknwon|4|h|p|Level four boss. It moves over the walls and has its weakness located in the center where it shoots laser beams. 
-![]()|Unknwon|4|h|p|Level four final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points.
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/capsules.png?raw=true)|Unknwon|4|h|p|Level four boss. It moves over the walls and has its weakness located in the center where it shoots laser beams. 
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/design/table/enemies/boss_lvl4.png?raw=true)|Unknwon|4|h|p|Level four final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points.
 ![]()|Unknwon|5|h|p|These enemies move around, when they are nearby the player they shoot.
 ![]()|Unknwon|5|h|p|When spawns remains inmobile shooting laser beams. 
 ![]()|Unknwon|5|h|p|Act as an obstacle.
