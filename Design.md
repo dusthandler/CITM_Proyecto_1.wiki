@@ -49,7 +49,10 @@ s|Unknwon|4|h|p|This enemy has laser turrets attached all over its surface.
 s|Unknwon|4|h|p|Obstacle that moves up and down. 
 s|Unknwon|4|h|p|This mine will pursuit the player until it is nearby to explode. 
 s|Unknwon|4|h|p|Level 4 boss. It moves over the walls and has its weakness located in the center where it shoots laser beams. 
-s|Unknwon|4|h|p|Level 4 final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points. 
+s|Unknwon|4|h|p|Level 4 final boss. It is a clamlike robot that spreads plasma bubbles, autotargeted laser beams and common projectiles. When it opens, it shows its weakness points.
+s|Unknwon|5|h|p| 
+s|Unknwon|5|h|p|
+s|Unknwon|5|h|p|
 
 
 
