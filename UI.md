@@ -1,6 +1,8 @@
 - Workflow of menus: attract player, high scores, end game, etc.
 
-The score, lives, player and POW menus have a technological/futuristic aspect. They try to transmit a robotic invasion context and he does it using blue and silver tones, representative cold colors of intelligence and technology.
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/last%20resort%20workflow.png)
+
+The score, lives, player and POW menus have a technological/futuristic aspect. They try to transmit an alien/robotic invasion context and he does it using blue and silver tones, representative cold colors of intelligence and technology.
 
 ![alt text](https://raw.githubusercontent.com/dusthandler/CITM_Proyecto_1/master/docs/Screenshots%20gameplay/UI/Scrore_Lives_PowerBar.PNG)
 
