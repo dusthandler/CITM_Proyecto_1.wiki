@@ -62,6 +62,8 @@ You can find a link to the image of the menu clicking on its name.
 </p> 
 
 
+
+
 - Typographies
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI%20spritesheed/UiSpritesheed.png" width="320">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/continue.png" width="320">
