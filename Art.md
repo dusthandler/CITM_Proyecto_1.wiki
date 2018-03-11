@@ -151,6 +151,8 @@ When you defeated this boss, the sky turns into red and the level final boss app
 
 The last fight of the level is against his stage 2. This stage will shoot you rockets and lasers and continues spawning enemies, and you have to shoot his eye to beat him.
 
+BOSS level 3 2
+
 ### And the tilemaps here:
 In this level design we do not find any midground, however, it's have sea or "river" waves and so on.
 * Background tilemap:
