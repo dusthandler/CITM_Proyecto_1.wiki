@@ -1,5 +1,7 @@
 ### Music
 
+Composers: Toshio Shimizu, Yasuo Yamate
+
 |Level| Music                   |Image of when it starts  | 
 |:----| :---------------------- |:-----:|
 |Neo-Geo|[Intro Neo-Geo](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg) |![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)       |
@@ -145,3 +147,10 @@ Here are grouped the SFX that are repeated in all or several levels
 [Art](Art)
 
 [How to extract sprites](HowTo)
+
+***
+
+##Sources
+
+[Wikipedia](https://en.wikipedia.org/wiki/Last_Resort_(video_game))
+
