@@ -10,8 +10,14 @@ objects etc.
 (keyboard/mouse/gamepad)
 
 ##Pick-up items
+
 Picture|Name|Description
 -------|----|-----------
+sprite|HPower|This power-up gives the player missiles.
+sprite|LPower|This powe-up gives the player lasers.
+sprite|GPower|This powe-up gives the player bombs.
+sprite|SPower|This pick-up boosts player's movement.
+sprite|ZPower|This pick-up slows down the player's movement. 
 
 
 
