@@ -7,6 +7,10 @@ In this game we can see impressive pixel art although for the age the game was r
 Keeping in mind the clearly storyline of the game plot, we move to a post-apocalyptic-cyberpunk theme and if we compare the other similar games of the moment, this game contrast of the others with one awesome visual section.
 The plot of the storyline always happens on night and predomine dark tones, perfect to transmit the big danger wich the humanity stands on.
 
+
+***
+
+
 ## CONCEPT ART
 
 We found what could be called concept art sketches on one japanese [game manual pdf](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/manual/Last_Resort_1994_SNK_JP.pdf), nice draws:
@@ -35,6 +39,10 @@ We found what could be called concept art sketches on one japanese [game manual 
 <p align="center">
 <img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/captura1011.png" width="640">
 
+
+***
+
+
 # SPRITES
 
 The big deal, the 95% of the efforts and time of the assignment is here. We make at the start of the assignment a "howto" to work all groups together and following the same workflow to avoid or improve doubts and several problems.
@@ -45,19 +53,41 @@ And you can see ALL the sprites and spritesheets [here](https://github.com/dusth
 
 # Level art
 
-## Narrative Structure
+### Narrative Structure
 
 Many years in the future, the human race has finally figured out how to settle colonies in the space. Nevertheless, a mysterious virus attacks the primary computer operating the first mankind space station, causing all their automated machines and other humans to turn against them. 
 The infected computer ends up attacking the Earth. Humans last hope remains in sending someone in the helm of an advanced fighting ship that is immune to getting this virus. 
 
-## Alternative narrative
+However, we find also a alternative narrative, and we think this is cool and try to explain here:
+
+### Alternative narrative
 
 “It is the not too distant future. Humanity has created a utopian world based on industrialism and expansion... but it would not last. Politics and the need for power have corrupted the world's leaders, and invaders from other worlds have taken the opportunity to destroy the world. The once great human cities have been destroyed and only a few patches of human existence remain. Some freedom fighters still exist, and now they fly their ships into enemy territory to defeat the aliens and save the world.” (Sub Sane, 2005)
 
 
-* Level 1
+* ## Level 1: City Wasteland
 
 (general capture level 1)
+
+The beginning of the game, the middle of the story. 
+The journey starts with you and your ship flying over a highway. Enemies suddenly appear to fight you, shoot them in order to get points and the chance of getting a valuable pick-up which give you weapons boost. You will get a big enemy that appears from the back rather than the sides, this enemy will take you extra time to take down. There are some harmless cars that will provide you extra points If you shot them.
+Once you get the tunnel, you’ll reach the first checkpoint. Inside the tunnel, the enemies will appear very quickly and it will become crowded very quickly. Some enemies will appear within the air and others from the right side. After a few waves of enemies, you’ll reach the level one mid-boss. 
+The mid-boss is a huge tank, it will fire bullets at you and there will be other enemies that will also try to take you down.  After this boss, you will have to battle more enemies until you reach the final level one boss.
+The final boss consists of a half-destroyed metal skeleton. His most powerful weapon is as well his weakness, an eye located in his crotch. There may be another opponent that comes with the skeleton that will support the metal skeleton. 
+
+### And the tilemaps here:
+* Background tilemap:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%201/Background/lvl1_backgroundTile_NeverStatic.png)
+
+* MidGround tilemap: 
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%201/Background/lvl1_midGroundBuildingsTile_NeverStatic.png) 
+
+* ForeGround tilemap:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%201/Background/lvl1_fgTileMap_NeverStatic_roadStreetlightsAllMinIntensity.png)
+
 
 
 
