@@ -209,9 +209,10 @@ The controls were pretty simple, for movement you had the stick, and you had one
 </p>
 
 # History of the game 
-Last Resort was released by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
+Last Resort was released and published by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
 SNK is a videogame company was used to be very successfull. They created NeoGeo System for arcade games in 1992, and two years later, they bringed NeoGeo System CD to homes all across Japan. And in 1995, also in USA.
-Last Resort was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh and Eri Kohjitani; Toshio Shimizm and tate Norio at Sound Team, Takefumi Yamamoto on the programming sector and Yasumi Tozo as producer. Snk also published the game.
+
+Last Resort was created by a team formed by the designers Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh and Eri Kohjitani; Toshio Shimizm and tate Norio at Sound Team, Takefumi Yamamoto on the programming sector and Yasumi Tozo as producer. SNK also published the game.
 
 Versions:
 * Its first release was in March 23rd of 1992 in USA, and in April 24th of the same year in Japan on Neo Geo System.
