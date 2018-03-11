@@ -182,7 +182,7 @@ Utilises a onboard Yamaha YM2610 sound chip and can achieve 15 channels of sound
 The specifications for the size of the roms are 330megabits, for this reason at init the system is displayed a splash screen showing this message:
 
 <p align="center">
-<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/neogeoMemoryCard.jpg" width="320">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/330megaIntro.png" width="320">
 </p>
 However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45MB for the game, this is because later the storage was improved throught new technology of memory called "Bank Switching", increasing the original storage to one maximum of 1 gigabit (128MB). This news cartridges shows after splash screen a new message displaying "Giga Power" denoting its improved performance. 
 
@@ -200,10 +200,9 @@ However, the Last Resort for the NeoGeo game console, utilises a cartridge of 45
 
 ## NeoGeo Home AES console controls
 
-The Aes (arcade entretainment system) 
-
-
-
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/last_resort_cartridge_jap.jpg" width="320">
+</p>
 
 # History of the game 
 Last Resort was released by SNK, created in 1978. ![](https://www.snkplaymore.co.jp/us/wp/wp-content/uploads/2016/11/snk_logo.jpg)
