@@ -9,9 +9,18 @@ objects etc.
 - Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
 
+##Pick-up items
+Picture|Name|Description
+-------|----|-----------
+sprite|H Power|This power-up gives the player missiles.
+sprite|L Power|This powe-up gives the player lasers.
+sprite|G Power|This powe-up gives the player bombs.
+sprite|S Power|This pick-up boosts player's movement.
+sprite|Z Power|This pick-up slows down the player's movement. 
+
 
 ## Enemies
-Sprite|Name|Stage|Hits|Points|Description
+Picture|Name|Stage|Hits|Points|Description
 ------|----|-----|----|------|-----------
 car_sprite|Unknown|1|1|100|Harmless enemies. They appear at the beginning of the level one. 
 sprite_2|Unknown|1|1|points|This enemy does nothing but passing through the screen acting as an obstacle. 
