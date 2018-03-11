@@ -168,7 +168,6 @@ this level does not have tilemap here
 
 * ## Level 4:
 
-Level 4: Volcanic Lair
 You appear in a robotic cave with magma at the background. Flying robots and mechanic spiders spawns and you have to defeat them. 
 
 VOLCANIC CAVE 1
@@ -188,9 +187,6 @@ VOLCANIC CAVE 4
 When you defeat them, you’ll have to enter in a room where you’ll have to fight against a boss. This boss is cercled-form who expands vertically and shoot you bullets and homing spheres and spawns enemies.
 
 BOSS 
-
-
-(level description here)
 
 ### And the tilemaps here:
 In this level design also has seems to do not include any midground too.
