@@ -137,6 +137,40 @@ this level does not have tilemap here
 
 * And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%203)
 
+* ## Level 4:
+
+(general captures here)
+
+(level description here)
+
+### And the tilemaps here:
+In this level design also has seems to do not include any midground too.
+
+* Background tilemap:
+part1:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%204/Background/tilemaps/Tilemaplava1.png)
+
+And all iterations [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%204/Background/tilemaps)
+
+part2:
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%204/Background/tilemaps/tilemaplvl4.png)
+
+
+* MidGround tilemap:  this level does not have tilemap here
+
+* ForeGround tilemap:
+
+part1:
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%204/Background/tilemaps/tilemapwalls.png)
+
+Part2 (boss aproximation):
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/Lvl%204/Background/tilemaps/Tilemapfinal.png)
+
+* And full spritesheets of background [here](https://github.com/dusthandler/CITM_Proyecto_1/tree/master/_Sprites%20Terrassa/Lvl%204/Background)
+
 
 
 
