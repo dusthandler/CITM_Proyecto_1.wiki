@@ -11,7 +11,7 @@ objects etc.
 
 ##Pick-up items
 Picture|Name|Description
--------|----|-----------
+---------|-------|---------------
 sprite|HPower|This power-up gives the player missiles.
 sprite|LPower|This powe-up gives the player lasers.
 sprite|GPower|This powe-up gives the player bombs.
