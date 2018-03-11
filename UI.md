@@ -18,11 +18,11 @@ You can find a link to the image of the menu in its name.
 
 4) [Options](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20Options/GameOptions.png)- Let the player choose the difficulty, the amount of continues and test de sound.
 
-5) [Tutorial](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Tutorial/lresort007.png)-
+5) [Tutorial](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Tutorial/lresort007.png)- Explains to the player how to handle the spaceship and the unit.
 
-6) [Game](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/game%20ui.png)- 
+6) [Game](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/game%20ui.png)- Shows the highscore and the points, lives, number and power of each player.
 
-7) [Stage clear](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Stages/Stage1.png)-
+7) [Stage clear](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Stages/Stage1.png)- When the player complete a level this menu shows the score and the bonus score won.
 
 8) [Hightscores](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Highscores/Highscore.png)-
 
