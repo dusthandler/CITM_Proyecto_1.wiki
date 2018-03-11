@@ -1,4 +1,4 @@
-- Workflow of menus: attract player, high scores, end game, etc.
+#Workflow
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/last%20resort%20workflow.png)
 
@@ -6,13 +6,9 @@ The score, lives, player and POW menus have a technological/futuristic aspect. T
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/all%20ui.png)
 
-The "continue Screen" use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
-
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Screenshots%20gameplay/UI/Continue.PNG)
+9) The "continue Screen" use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
 
 Highscore screen
-
-![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/Screenshots%20gameplay/UI/highscore.png)
 
 - HUD Analysis: each area of the ingame UI explained.
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc
