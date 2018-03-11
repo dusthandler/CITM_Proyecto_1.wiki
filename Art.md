@@ -228,9 +228,7 @@ Part2 (boss aproximation):
 
 * ## Level 5:
 
-(general captures here)
-
-(level description here)
+At the start of the level, you appear in the space and quickly enemies come around. After a couple of seconds a giant spaceship appears from upside the screen and start shooting you bullets. You have to shoot the downside of the spaceship down while more enemies continues appearing. Once you defeat it, the spaceship goes down while shoots big bullets to you with its drive.
 
 ### And the tilemaps here:
 In this level design also has seems to do not include any midground too.
