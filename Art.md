@@ -130,9 +130,26 @@ In this level the midground is composed by par and non pair rain particle effect
 
 * ## Level 3: Cave Lair
 
-(general captures here)
+In this level you start in a cave, and suddenly a bird-looking enemy spaceships attack you. When you defeat them, a flying bot and a giant boat appears from behind the water. You keep going forward while fighting new enemies and this giant boat.  This bot will constantly spawn bots and shot you with cannons.
 
-(level description here)
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/level3_1.png" width="320">
+</p>
+
+When you reach land, more enemies appear around you and try to hit you and new enemy tanks and turrets keep appearing. You have to keep fighting for a while until the mid-boss spawn.
+This mid-boss is disc-formed and it opens to shoot you. It shoots lasers and spawns little spaceships.
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/level3_2.png" width="320">
+</p
+
+When you defeated this boss, the sky turns into red and the level final boss appears. First, you have to fight against his stage 1, this stage spans enemies and shoot you rockets and bullets, and for beat it you’ll have to shoot him right in the knee.
+
+<p align="center">
+<img src="https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/wiki/images/art/levels/level3_3.png" width="320">
+</p
+
+The last fight of the level is against his stage 2. This stage will shoot you rockets and lasers, and you have to shoot his eye to beat him.
 
 ### And the tilemaps here:
 In this level design we do not find any midground, however, it's have sea or "river" waves and so on.
