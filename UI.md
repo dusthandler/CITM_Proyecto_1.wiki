@@ -4,7 +4,7 @@
 
 The score, lives, player and POW menus have a technological/futuristic aspect. They try to transmit an alien/robotic invasion context and he does it using blue and silver tones, representative cold colors of intelligence and technology.
 
-![alt text](https://raw.githubusercontent.com/dusthandler/CITM_Proyecto_1/master/docs/Screenshots%20gameplay/UI/Scrore_Lives_PowerBar.PNG)
+![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/game%20ui.png)
 
 The "continue Screen" use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
 
