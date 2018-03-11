@@ -1,6 +1,6 @@
 ## Workflow
 
-Scheme of how the menus are connected
+Scheme of how the menus are connected.
 
 ![alt text](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/docs/UI/last%20resort%20workflow.png)
 
@@ -30,7 +30,7 @@ You can find a link to the image of the menu in its name.
 
 9) [Continue](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Continue/Continue0.png)- shows the player how much time he has to retry before losing the complete progress. Use red burning letters on a black background to provoke a sense of violence and discomfort, you are going to lose.
 
-10) [Game over](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20over/GameOver.png)- 
+10) [Game over](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20over/GameOver.png)- Appears when the player has lost or has completed the game.
 
 11) [Game completed](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd.png) (1rst time)-
 
