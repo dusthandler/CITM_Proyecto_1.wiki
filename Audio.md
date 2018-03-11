@@ -1,5 +1,7 @@
 [Return to home](Home)
 
+***
+
 # General Analysis
 ## Page Content:
 * [Music](#music)
